@@ -23,3 +23,7 @@ updates:
       # eslint-config-next needs TypeScript below 6.1. Remove when it allows 7.
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
+      # The React, import and jsx-a11y plugins inside eslint-config-next support
+      # ESLint up to 9. Remove when all three list 10 as a peer.
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
