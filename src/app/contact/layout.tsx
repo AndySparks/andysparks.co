@@ -1,13 +1,12 @@
+import { sharing } from "@/lib/sharing";
 import type { Metadata } from "next";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Contact Andy Sparks — Executive Coach for Startup Founders",
+  title: "Contact",
   description:
     "Get in touch with Andy Sparks. Reach out about executive coaching for startup founders, or just to say hello.",
-  alternates: {
-    canonical: "/contact",
-  },
+  ...sharing("/contact", "home"),
 };
 
 export default function ContactLayout({

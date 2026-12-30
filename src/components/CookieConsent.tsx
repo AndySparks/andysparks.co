@@ -1,44 +1,77 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import Script from "next/script";
 import "../styles/cookie-consent.css";
 
-const GA_ID = "G-Q6TXGGC33Q";
-const CONSENT_KEY = "cookie-consent";
+import { GA_ID, CONSENT_KEY, track } from "@/lib/analytics";
 
 type Consent = "granted" | "denied" | null;
 
 function getStoredConsent(): Consent {
   if (typeof window === "undefined") return null;
-  const value = localStorage.getItem(CONSENT_KEY);
-  if (value === "granted" || value === "denied") return value;
-  return null;
+  try {
+    const value = localStorage.getItem(CONSENT_KEY);
+    return value === "granted" || value === "denied" ? value : null;
+  } catch {
+    return null;
+  }
+}
+
+function subscribe(notify: () => void) {
+  window.addEventListener("storage", notify);
+  window.addEventListener("consent-change", notify);
+  return () => {
+    window.removeEventListener("storage", notify);
+    window.removeEventListener("consent-change", notify);
+  };
+}
+
+export function CookieSettings() {
+  return (
+    <button className="cookie-settings" type="button"
+      onClick={() => window.dispatchEvent(new Event("cookie-settings"))}>
+      Cookies
+    </button>
+  );
 }
 
 export function CookieConsent() {
-  const [consent, setConsent] = useState<Consent>(null);
-  const [visible, setVisible] = useState(false);
+  const stored = useSyncExternalStore(subscribe, getStoredConsent, () => undefined);
+  const [session, setSession] = useState<Consent>(null);
+  const consent = session ?? stored;
+  const [editing, setEditing] = useState(false);
+  const visible = consent === null || editing;
 
   useEffect(() => {
-    const stored = getStoredConsent();
-    if (stored) {
-      setConsent(stored);
-    } else {
-      setVisible(true);
-    }
+    const edit = () => setEditing(true);
+    window.addEventListener("cookie-settings", edit);
+    return () => window.removeEventListener("cookie-settings", edit);
   }, []);
 
-  function accept() {
-    localStorage.setItem(CONSENT_KEY, "granted");
-    setConsent("granted");
-    setVisible(false);
-  }
+  useEffect(() => {
+    if (consent === undefined) return;
+    window[`ga-disable-${GA_ID}`] = consent !== "granted";
+    if (consent !== "granted") return;
+    function onClick(event: MouseEvent) {
+      if (event.target instanceof Element && event.target.closest("a[data-course-interest]")) {
+        track("course_interest");
+      }
+    }
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, [consent]);
 
-  function decline() {
-    localStorage.setItem(CONSENT_KEY, "denied");
-    setConsent("denied");
-    setVisible(false);
+  function choose(value: Exclude<Consent, null>) {
+    setEditing(false);
+    window[`ga-disable-${GA_ID}`] = value === "denied";
+    try {
+      localStorage.setItem(CONSENT_KEY, value);
+      setSession(null);
+      window.dispatchEvent(new Event("consent-change"));
+    } catch {
+      setSession(value);
+    }
   }
 
   return (
@@ -63,16 +96,16 @@ export function CookieConsent() {
       {visible && (
         <div className="cookie-banner" role="dialog" aria-label="Cookie consent">
           <p className="cookie-banner-text">
-            This site uses cookies for analytics.{" "}
+            {editing && consent ? `Analytics cookies are ${consent === "granted" ? "on" : "off"}.` : "This site uses cookies for analytics."}{" "}
             <a href="/legal">
               Learn more
             </a>
           </p>
           <div className="cookie-banner-actions">
-            <button className="cookie-banner-decline" onClick={decline}>
+            <button className="cookie-banner-decline" onClick={() => choose("denied")}>
               Decline
             </button>
-            <button className="cookie-banner-accept" onClick={accept}>
+            <button className="cookie-banner-accept" onClick={() => choose("granted")}>
               Accept
             </button>
           </div>

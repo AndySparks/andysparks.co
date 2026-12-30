@@ -2,19 +2,19 @@
 title: "Startup States: Jungle, Dirt Road, Highway"
 date: "2022-12-18"
 description: "Based on Jeff Bussgang's framework, Andy Sparks explores three distinct phases of startup maturity: the jungle, dirt roads, and the highway."
-image: "/images/essays/jungle-dirtroad-highway.png"
-imageAlt: "Startup phases: Jungle, Dirt Road, Highway"
+image: "/images/essays/ink/road.webp"
+imageAlt: "A winding dirt track through dense forest becomes a highway to a city."
 oldPath: "/hoo-boy/issue-11-startup-phases-jungle-dirt-road-highway"
 tags: ["startup-strategy"]
 ---
-
-# Startup States: Jungle, Dirt Road, Highway
 
 ## Hard Work vs. Overwork
 
 Andy Sparks opens by distinguishing between genuine hard work and overwork. He compares startup founders to Olympic athletes, arguing that sleep, exercise, and diet should be viewed as performance requirements rather than luxuries. Neglecting health can manifest in physical stress symptoms, decreased decision-making ability, and eventual burnout.
 
 ## Three Startup Phases
+
+![Startup phases: Jungle, Dirt Road, Highway](/images/essays/jungle-dirtroad-highway.png)
 
 Based on Jeff Bussgang's framework from [*Mastering the VC Game*](https://www.amazon.com/Mastering-VC-Game-Venture-Start-up/dp/1591844444), Sparks explores three distinct phases of startup maturity:
 

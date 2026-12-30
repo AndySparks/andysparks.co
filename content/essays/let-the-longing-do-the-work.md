@@ -2,8 +2,8 @@
 title: "Captain's Log: October 2020; Letting the Longing Do the Work"
 date: "2020-10-20"
 description: "Six weeks ago, I wrapped up my last week as CEO of Holloway to pursue a vague new career made up of a mixture of research, writing, and coaching."
-image: "/images/essays/dolores-in-the-morn.jpg"
-imageAlt: "Morning at Dolores Park"
+image: "/images/essays/ink/dolores.webp"
+imageAlt: "Morning mist over San Francisco seen from Dolores Park."
 oldPath: "/post/let-the-longing-do-the-work"
 tags: ["career"]
 ---
@@ -27,6 +27,8 @@ Into a few weeks of this new beginning, I find myself loving coaching more than 
 I've shifted my focus to projects that support becoming a coach, and while writing a book and creating a podcast and all that are still things I'm working on, there's only so much time.
 
 ## Updates
+
+![Morning at Dolores Park](/images/essays/dolores-in-the-morn.jpg)
 
 I've been throwing myself into books on the subject of coaching, and I want to keep studying. Many coaches have been generous with their time and shared their experiences over the phone or Zoom or long DM threads on Twitter. I'm loving this period of learning and am grateful for all the time folks have been giving.
 

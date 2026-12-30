@@ -2,8 +2,8 @@
 title: "Captain's Log: September 2021"
 date: "2021-09-09"
 description: "A lot has happened since I sent Edition 7 of letters in April. Most importantly, I'm excited to share about my new climate-focused coaching company"
-image: "/images/essays/captains-log-sep-2021.jpeg"
-imageAlt: "Captain's Log September 2021"
+image: "/images/essays/ink/nest.webp"
+imageAlt: "Two swallows build a nest together."
 oldPath: "/post/8-captains-log-september-2021"
 tags: ["career"]
 ---
@@ -23,6 +23,8 @@ So I guess my message for today is that you deserve to feel big, and I hope one 
 **We live in Denver now!** Our movers came on April 29th and were supposed to show up in Denver on June 2nd. They showed up on June 22nd. That was a nice lesson in patience. This is the first time living in my own whole house. We live within walking distance to Rino in Denver, but we have enough peace and quiet to have a fun little backyard. Needless to say, I've been enjoying transforming into a childless semi-suburban Dad. If you know anyone rad in Denver I should meet, please let me know!
 
 **Between**: Right after I left Holloway, I declared I was going to start a podcast about relationships between co-founders and leaders. A friend of mine created the artwork for it, I built the website, and I even had guests who were ready to come on the show. But something just didn't feel right about it. And that lack of rightness has led me to decide to pull the plug on Between. In retrospect, I think I rushed my decisions after Holloway out of a need to be "doing something creative" as I sat with the discomfort of being in the middle of a career transition. So, I'm sorry to folks who were looking forward to it, but I learned a valuable lesson about not rushing into announcements about things and how valuable it is to listen to my gut.
+
+![Captain's Log September 2021](/images/essays/captains-log-sep-2021.jpeg)
 
 **Shenpa**: Shenpa is an ineffable (i.e. something that can't easily be put into words) Tibetan concept I discovered in May. If you struggle with anger, imposter syndrome, a noisy inner critic, or any kind of general stress or anxiety, this is genuinely the single most helpful tool I've found for working with that stuff personally AND with my clients. You can read about the idea [here](https://www.lionsroar.com/how-we-get-hooked-shenpa-and-how-we-get-unhooked/), and listen to Tibetan nun Pema Chodron talk about it [here](https://www.amazon.com/Fully-Alive-Retreat-Beautifully-Uncertainty/dp/1611800315) and [here](https://www.amazon.com/Dont-Bite-Hook-Resentment-Destructive/dp/1590304349).
 

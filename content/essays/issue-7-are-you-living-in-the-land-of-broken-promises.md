@@ -2,13 +2,11 @@
 title: "The False Cultural Promises of a CEO"
 date: "2022-10-16"
 description: "Managers often operate in what the author calls the land of broken promises, claiming high concern for both people and production while delivering neither."
-image: "/images/essays/broken-promises.png"
-imageAlt: "The land of broken promises"
+image: "/images/essays/ink/bridge.webp"
+imageAlt: "Two halves of a bridge fail to meet above a river."
 oldPath: "/hoo-boy/issue-7-are-you-living-in-the-land-of-broken-promises"
 tags: ["management"]
 ---
-
-# The False Cultural Promises of a CEO
 
 Welcome to Issue #7!
 
@@ -33,6 +31,8 @@ Management shapes our lives through its impact on markets, moods, salaries, and 
 Before improving management, we must develop shared language about what it is, what it should accomplish, and where it fails.
 
 ## Big Idea #7: The Land of Broken Promises
+
+![The land of broken promises](/images/essays/broken-promises.png)
 
 [The Managerial Grid](https://www.amazon.com/MANAGERIAL-GRID-LEADERSHIP-ACHIEVING-PRODUCTION/dp/B000H7GSHK) framework (based on Robert Blake & Jane Mouton's 1964 model) visualizes management styles across two dimensions: concern for people and concern for production.
 

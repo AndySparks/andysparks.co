@@ -2,6 +2,8 @@
 title: "Failure is a Process"
 date: "2019-12-22"
 description: "A few weeks ago, a Good Work reader asked if I'd write about recovering from failure. I was grateful to have been given the opportunity to think about this one."
+image: "/images/essays/ink/potter.webp"
+imageAlt: "A potter shapes a new vessel at the wheel among broken pots."
 oldPath: "/post/failure-is-a-process"
 tags: ["coaching"]
 ---

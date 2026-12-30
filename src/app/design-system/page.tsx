@@ -2,29 +2,28 @@ import { Container } from "@/components/Container";
 import "../../styles/design-system.css";
 
 const COLORS = {
-  Greens: [
-    { name: "Evergreen", hex: "#2b3a24", light: true },
-    { name: "Forest", hex: "#3d4f2f", light: true },
-    { name: "Olive", hex: "#556b3a", light: true },
-    { name: "Leaf", hex: "#6e8a4a", light: true },
-    { name: "Spring", hex: "#8aaa5e", light: false },
+  Ink: [
+    { name: "Heading", hex: "#30391c", light: true },
+    { name: "Action", hex: "#35411f", light: true },
+    { name: "Secondary", hex: "#626051", light: true },
+    { name: "Positive", hex: "#386149", light: true },
+    { name: "Soft", hex: "#d3d5bc", light: false },
   ],
-  "Golds & Warm": [
-    { name: "Brass", hex: "#c9952c", light: true },
-    { name: "Gilt", hex: "#deb04a", light: false },
-    { name: "Firelight", hex: "#e8c76a", light: false },
-    { name: "Ember", hex: "#b85c2a", light: true },
+  Accents: [
+    { name: "Brass", hex: "#998044", light: false },
+    { name: "Accent", hex: "#55642e", light: true },
+    { name: "Highlight", hex: "#cab27c", light: false },
+    { name: "Tint", hex: "#edeedb", light: false },
+    { name: "Error", hex: "#a42b18", light: true },
   ],
   Foundations: [
-    { name: "Parchment", hex: "#f2ead4", light: false },
-    { name: "Warm Paper", hex: "#e5dabf", light: false },
-    { name: "Khaki", hex: "#c4b496", light: false },
-    { name: "Chocolate", hex: "#3b2f26", light: true },
-    { name: "Night", hex: "#1e1a16", light: true },
-  ],
-  "Cool Note": [
-    { name: "River", hex: "#6b8fa3", light: true },
-    { name: "Smoke", hex: "#8fb3c4", light: false },
+    { name: "Paper", hex: "#faf8ef", light: false },
+    { name: "Wash", hex: "#f1eedf", light: false },
+    { name: "Hairline", hex: "#b7b29a", light: false },
+    { name: "Text", hex: "#27291f", light: true },
+    { name: "Night", hex: "#1b1e11", light: true },
+    { name: "Slate", hex: "#47616a", light: true },
+    { name: "Mist", hex: "#bac9cd", light: false },
   ],
 };
 
@@ -38,6 +37,8 @@ const SPACING = [
   { name: "--space-3xl", value: "128px" },
 ];
 
+export const metadata = { robots: { index: false, follow: false } };
+
 export default function DesignSystem() {
   return (
     <Container>
@@ -46,7 +47,7 @@ export default function DesignSystem() {
         <p
           style={{
             fontStyle: "italic",
-            color: "var(--color-olive)",
+            color: "var(--color-secondary)",
             marginBottom: "var(--space-xl)",
           }}
         >
@@ -74,7 +75,7 @@ export default function DesignSystem() {
                     className="ds-swatch"
                     style={{
                       background: swatch.hex,
-                      color: swatch.light ? "#f2ead4" : "#2a2520",
+                      color: swatch.light ? "#faf8ef" : "#2a2520",
                       borderColor: swatch.light ? "transparent" : undefined,
                     }}
                   >
@@ -93,14 +94,14 @@ export default function DesignSystem() {
 
           <div className="ds-type-sample">
             <div className="ds-type-label">
-              Display / 42px / Fraunces 700
+              Display / 48–76px / Inter 500
             </div>
             <div
               style={{
                 fontSize: "var(--type-display)",
-                fontWeight: 700,
+                fontWeight: 500,
                 lineHeight: "var(--leading-tight)",
-                color: "var(--color-evergreen)",
+                color: "var(--color-heading)",
               }}
             >
               Serious aims, playful methods.
@@ -108,23 +109,23 @@ export default function DesignSystem() {
           </div>
 
           <div className="ds-type-sample">
-            <div className="ds-type-label">H1 / 32px / Fraunces 700</div>
+            <div className="ds-type-label">H1 / 40–60px / Inter 500</div>
             <h1>Why Co-Founders Struggle</h1>
           </div>
 
           <div className="ds-type-sample">
-            <div className="ds-type-label">H2 / 26px / Fraunces 600</div>
+            <div className="ds-type-label">H2 / 28–34px / Inter 500</div>
             <h2>The Bear Market for Progress</h2>
           </div>
 
           <div className="ds-type-sample">
-            <div className="ds-type-label">H3 / 22px / Fraunces 600</div>
+            <div className="ds-type-label">H3 / 25px / Inter 500</div>
             <h3>Curiosity as a Civic Virtue</h3>
           </div>
 
           <div className="ds-type-sample">
             <div className="ds-type-label">
-              Subtitle / 22px / Fraunces 300 Italic
+              Subtitle / 22px / Inter 300 Italic
             </div>
             <p
               style={{
@@ -132,7 +133,7 @@ export default function DesignSystem() {
                 fontWeight: 300,
                 fontStyle: "italic",
                 lineHeight: "var(--leading-snug)",
-                color: "var(--color-olive)",
+                color: "var(--color-secondary)",
               }}
             >
               A philosophy of human flourishing.
@@ -141,7 +142,7 @@ export default function DesignSystem() {
 
           <div className="ds-type-sample">
             <div className="ds-type-label">
-              Body / 19px / Fraunces 400 / 1.7 line-height
+              Body / 17–19px / Inter 400 / 1.7 line-height
             </div>
             <p>
               The best partnerships are built on{" "}
@@ -156,11 +157,11 @@ export default function DesignSystem() {
 
           <div className="ds-type-sample">
             <div className="ds-type-label">
-              Meta / 13px / IBM Plex Mono 400
+              Meta / 13px / Inter 400
             </div>
             <p
               style={{
-                fontFamily: "var(--font-mono)",
+                fontFamily: "var(--font-ui)",
                 fontSize: "var(--type-xs)",
                 color: "var(--color-ink-light)",
               }}
@@ -196,7 +197,7 @@ export default function DesignSystem() {
                 width: "var(--width-content)",
                 maxWidth: "100%",
                 height: 24,
-                background: "var(--color-forest)",
+                background: "var(--color-action)",
                 opacity: 0.2,
                 borderRadius: 2,
               }}
@@ -209,7 +210,7 @@ export default function DesignSystem() {
                 width: "var(--width-wide)",
                 maxWidth: "100%",
                 height: 24,
-                background: "var(--color-brass)",
+                background: "var(--color-accent)",
                 opacity: 0.2,
                 borderRadius: 2,
               }}

@@ -2,7 +2,13 @@
 title: "A Non-Dystopian View of Work"
 date: "2019-03-02"
 description: "A hopeful vision for the future of work that centers meaning, purpose, and human connection over productivity and optimization."
+continuation:
+  when: "A week later"
+  label: "Renovate Your Inner Self Through Journaling"
+  slug: "renovate-your-inner-self-through-journaling"
 tags: ["career"]
+image: "/images/essays/ink/plaza.webp"
+imageAlt: "A train passes a sunlit plaza among redwoods and vaulted glass buildings."
 oldPath: "/post/a-non-dystopian-view-of-work"
 ---
 

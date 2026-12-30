@@ -2,13 +2,11 @@
 title: "On New Chapters (and My New Chapter)"
 date: "2022-07-24"
 description: "Andy Sparks announces the launch of Hoo Boy, a new newsletter focused on business building and workplace culture, and explores Frederic Hudson's Cycle of Renewal."
-image: "/images/essays/cycle-of-renewal.png"
-imageAlt: "The Cycle of Renewal diagram"
+image: "/images/essays/ink/shoot.webp"
+imageAlt: "A fresh shoot emerges from an old stump."
 oldPath: "/hoo-boy/issue-1-cycle-of-renewal"
 tags: ["coaching"]
 ---
-
-# On New Chapters (and My New Chapter)
 
 Andy Sparks announces the launch of **Hoo Boy**, a new newsletter focused on business building and workplace culture. The publication replaces previous iterations called "Andy's Newsletter" and "Coach Class."
 
@@ -19,6 +17,8 @@ The newsletter targets "people who are building a company and care deeply about 
 Sparks emphasizes his commitment stems from extensive preparation: two months of reflection before public announcement, alignment work on his broader mission, and a one-year publishing guarantee.
 
 ## The Cycle of Renewal
+
+![The Cycle of Renewal diagram](/images/essays/cycle-of-renewal.png)
 
 This week's featured concept comes from Frederic Hudson's [*The Adult Years*](https://www.amazon.com/Adult-Years-Mastering-Art-Self-Renewal/dp/0787948012) (1991). The framework contrasts linear life progression (school, career, marriage, retirement) with cyclical patterns of renewal.
 

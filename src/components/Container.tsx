@@ -25,8 +25,8 @@ export function Container({
         maxWidth,
         marginLeft: "auto",
         marginRight: "auto",
-        paddingLeft: "var(--space-sm)",
-        paddingRight: "var(--space-sm)",
+        paddingLeft: "clamp(20px, 4vw, 40px)",
+        paddingRight: "clamp(20px, 4vw, 40px)",
       }}
     >
       {children}

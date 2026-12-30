@@ -14,27 +14,19 @@ The marginal cost of completeness is near zero with AI. Do the whole thing. Do i
 
 ## Design Philosophy
 
-"Serious aims, playful methods." Inspired by Tolkien's illustrations, Tufte's clarity, and the freedom to push creative limits. See `docs/superpowers/specs/2026-03-28-andysparks-site-redesign.md` for the full spec.
+Use documentary photography, generous space and a clear editorial grid. See the live components and `src/app/globals.css` for current design decisions. The March design documents describe an earlier iteration.
 
 ## Tech Stack
 
 - Next.js 16 (App Router) + TypeScript
 - Tailwind CSS 4 + custom CSS variables for design tokens
-- Fraunces (variable serif, Google Fonts) for body/display
-- IBM Plex Mono for meta/code
+- Inter with a dedicated subset for directional arrows
 - Resend for email (newsletter signup, contact form)
 - GA4 for analytics
 
 ## Design Rules
 
-1. **Spacing tokens: base 8.** Margins, padding, gaps use `--space-*` tokens (8, 16, 32, 48, 64, 96, 128px). These create the macro rhythm of the page.
-2. **Type scale: ratio-based, use what reads right.** The scale (13, 14, 20, 22, 26, 32, 42px) follows typographic logic, not the spacing grid. Don't force type sizes onto base 8.
-3. **Detail values: use what looks right.** Border-radius (4px), border-width (1px, 2px), input padding (10px, 12px), icon sizing — these serve the element, not the grid.
-4. Content width: 640px for prose, 940px for wide elements.
-5. Fraunces for all text. IBM Plex Mono for meta, dates, code, labels, form inputs.
-6. Color palette: earth tones (greens, golds, oranges) on parchment. Never cold or sterile.
-7. Warmth is non-negotiable. The site should feel handmade and alive.
-8. Full design system reference: `.interface-design/system.md`.
+Use the existing spacing and type tokens. Content, prose and wide layouts use 640px, 720px and 1220px respectively. Keep links recognizable in context and check focus, hover and touch behavior. Use the paper and ink palette in the global stylesheet.
 
 ## Setup
 
@@ -52,4 +44,4 @@ Essays live in `content/essays/` as markdown with YAML frontmatter. Images in `p
 
 ## Relationship to Management Craft
 
-Same maker, different register. MC is the scholarly journal (Signifier, cobalt + sienna, restrained). This site is the illuminated manuscript (Fraunces, earth tones, playful). They share warm foundations, craft-forward typography, and content-first layout. They diverge on color range, personality, and how much the design itself is allowed to be expressive.
+Management Craft uses Signifier, cobalt and sienna. This site uses Inter, photography and warm earth tones. Both prioritize readable, content-first layouts.

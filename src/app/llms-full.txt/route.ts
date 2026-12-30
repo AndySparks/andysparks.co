@@ -1,3 +1,5 @@
+import { getPageContent } from "@/lib/pages";
+import { profile } from "@/lib/profile";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
@@ -8,20 +10,27 @@ export function GET() {
 
   sections.push(`# Andy Sparks — Full Content
 
-> Executive coach for startup founders and CEOs
+> ${profile.description}
 
 ---`);
 
-  const aboutPath = path.join(process.cwd(), "content/pages/about.md");
-  if (fs.existsSync(aboutPath)) {
-    const { content } = matter(fs.readFileSync(aboutPath, "utf8"));
-    sections.push(`## About\n\n${content.trim()}`);
+  const about = getPageContent("about");
+  if (about) {
+    const text = about.content
+      .replace(/<small[^>]*>.*?<\/small>/g, "")
+      .replace(/<h2[^>]*>(.*?)<\/h2>/g, "### $1");
+    sections.push(`## About\n\n${text.trim()}`);
   }
+
+  const bio = getPageContent("media-bio");
+  if (bio) sections.push(`### Media bio\n\n${bio.content.trim()}`);
 
   const coachingPath = path.join(process.cwd(), "content/pages/coaching.md");
   if (fs.existsSync(coachingPath)) {
     const { content } = matter(fs.readFileSync(coachingPath, "utf8"));
-    sections.push(`## Coaching\n\n${content.trim()}`);
+    const text = content.replace(/<\/?div[^>]*>|<LibraryPhoto \/>/g, "")
+      .replace(/<h3>(.*?)<\/h3>/g, "### $1").replace(/\n{3,}/g, "\n\n");
+    sections.push(`## Coaching\n\n${text.trim()}`);
   }
 
   const logisticsPath = path.join(process.cwd(), "content/pages/coaching-logistics.md");

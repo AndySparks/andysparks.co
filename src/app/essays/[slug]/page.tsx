@@ -22,18 +22,22 @@ export async function generateMetadata({ params }: Props) {
   const essay = getEssayBySlug(slug);
   if (!essay) return {};
 
+  const images = essay.image ? [{ url: essay.image, alt: essay.imageAlt ?? essay.title }] : ["/share/essays.jpg"];
   return {
     title: essay.title,
     description: essay.description,
     alternates: {
       canonical: `/essays/${slug}`,
     },
+    twitter: { card: "summary_large_image", site: "@andysparks", images },
     openGraph: {
+      url: `/essays/${slug}`,
+      siteName: "Andy Sparks",
       title: essay.title,
       description: essay.description,
       type: "article",
       publishedTime: essay.date,
-      ...(essay.image ? { images: [{ url: essay.image }] } : {}),
+      images,
     },
   };
 }
@@ -86,6 +90,7 @@ export default async function EssayPage({ params }: Props) {
           <h1 className="essay-title">{essay.title}</h1>
           <div className="essay-date">
             {new Date(essay.date).toLocaleDateString("en-US", {
+              timeZone: "UTC",
               year: "numeric",
               month: "long",
               day: "numeric",
@@ -96,8 +101,9 @@ export default async function EssayPage({ params }: Props) {
               <Image
                 src={essay.image}
                 alt={essay.imageAlt || essay.title}
-                width={720}
-                height={450}
+                width={1200}
+                height={800}
+                sizes="(max-width: 720px) 92vw, 640px"
                 style={{ width: "100%", height: "auto" }}
                 priority
               />
@@ -108,6 +114,30 @@ export default async function EssayPage({ params }: Props) {
         <div className="essay-content">
           <MDXRemote source={essay.content} />
         </div>
+
+        {slug === "the-compound-interest-of-books" && (
+          <p className="essay-continuation">
+            In 2026, I <Link href="/about#library">scanned more than 500 of my books</Link> so I could ask them questions.
+          </p>
+        )}
+        {slug === "the-awkward-adolescence-of-ambition" && (
+          <p className="essay-continuation">
+            For more on how I got here, <Link href="/about#writing">a story about writing and a walk up Fifth Avenue</Link>.
+          </p>
+        )}
+        {slug === "keepers" && (
+          <p className="essay-continuation">
+            One of the friends I made in college <Link href="/about#teaching">ended up officiating our wedding</Link>.
+          </p>
+        )}
+        {essay.continuation && (
+          <p className="essay-continuation">
+            {essay.continuation.when} ·{" "}
+            <Link href={`/essays/${essay.continuation.slug}`}>
+              {essay.continuation.label}
+            </Link>
+          </p>
+        )}
 
         {related.length > 0 && (
           <nav className="essay-related">

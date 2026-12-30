@@ -2,6 +2,8 @@
 title: "Applying Science Terminology to Business"
 date: "2019-11-17"
 description: "At Mattermark, the company I helped start before Holloway, we were in the business of collecting data on private companies so investors could"
+image: "/images/essays/ink/momentum.webp"
+imageAlt: "One steel ball swings out from the row in a Newton’s cradle."
 oldPath: "/post/applying-science-terminology-to-business"
 tags: ["startup-strategy"]
 ---

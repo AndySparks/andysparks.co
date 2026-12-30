@@ -2,13 +2,15 @@
 title: "We Don't Have a Word for a Great Business Culture"
 date: "2022-10-02"
 description: "Using the Blake-Mouton Managerial Grid to explore why we don't have a word for 9,9 management, and why that's a disappointing commentary on our collective failure."
-image: "/images/essays/mouton-blake-managerial-grid.png"
-imageAlt: "Mouton-Blake Managerial Grid"
+image: "/images/essays/ink/crew.webp"
+imageAlt: "A rowing crew pulls in unison on a still river."
 oldPath: "/hoo-boy/issue-6-whats-better-than-bureaucracy"
+continuation:
+  when: "In the next issue"
+  label: "The promised definition of management"
+  slug: "issue-7-are-you-living-in-the-land-of-broken-promises"
 tags: ["management"]
 ---
-
-# We Don't Have a Word for a Great Business Culture
 
 The wonderful citizens of the Internet decided to name The Feynman Technique after [Richard Feynman](https://en.wikipedia.org/wiki/Richard_Feynman), one of my heroes. While endless bloggers all seem to know the technique, it's not clear he ever described it as we now know it. The gist is that if you can't explain something to a child, you don't understand it. The child's age in question ranges from six to a [freshman in college](https://www.notion.so/6253f46ff28c45b69b298e50d387d79f).
 
@@ -25,6 +27,8 @@ If I were to tell my ten-year-old nephew that his uncle is a _firefighter_, he'd
 ## The Blake-Mouton Managerial Grid
 
 The Mouton-Blake Managerial Grid, from [*Breakthrough in Organization Development*](https://hbr.org/1964/11/breakthrough-in-organization-development) (1964)
+
+![Mouton-Blake Managerial Grid](/images/essays/mouton-blake-managerial-grid.png)
 
 ## Theory
 

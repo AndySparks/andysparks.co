@@ -2,6 +2,8 @@
 title: "Putting People in Play"
 date: "2019-06-01"
 description: "Julian Weisser introduced me to a phrase I fell in love with this week: 'putting people in play.'"
+image: "/images/essays/ink/introductions.webp"
+imageAlt: "A friend introduces two people at a sidewalk café."
 oldPath: "/post/putting-people-in-play"
 tags: ["startup-strategy"]
 ---

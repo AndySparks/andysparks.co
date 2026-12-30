@@ -3,12 +3,12 @@
 }
 
 .ds-section-title {
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-sm);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-olive);
+  color: var(--color-secondary);
   margin-bottom: var(--space-md);
   padding-bottom: var(--space-xs);
   border-bottom: 1px solid var(--color-divider);
@@ -30,7 +30,7 @@
   align-items: flex-start;
   justify-content: flex-end;
   padding: 8px;
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: 11px;
   border: 1px solid var(--color-divider);
 }
@@ -51,7 +51,7 @@
 }
 
 .ds-type-label {
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   color: var(--color-muted);
   margin-bottom: var(--space-xs);
@@ -66,13 +66,13 @@
 
 .ds-spacing-bar {
   height: 24px;
-  background: var(--color-forest);
+  background: var(--color-action);
   border-radius: 2px;
   opacity: 0.3;
 }
 
 .ds-spacing-label {
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   color: var(--color-ink-light);
   white-space: nowrap;

@@ -2,13 +2,11 @@
 title: "Does Your Calendar Reflect Your Priorities?"
 date: "2022-08-07"
 description: "Years ago, Keith Rabois shared a principle that stuck with Sparks: your calendar should reflect your priorities. Most founder frustrations stem from misaligned time."
-image: "/images/essays/time-blocking-calendar.png"
-imageAlt: "Time blocking calendar example"
+image: "/images/essays/ink/planner.webp"
+imageAlt: "A pen and a sprig of rosemary lie across a weekly planner."
 oldPath: "/hoo-boy/issue-2-does-your-calendar-reflect-your-priorities"
 tags: ["founder-leadership"]
 ---
-
-# Does Your Calendar Reflect Your Priorities?
 
 This week Andy Sparks caught up with Paul Millerd, author of *The Pathless Path* and *Boundless*, to discuss "infovores," people who have an insatiable appetite for reading and learning.
 
@@ -19,6 +17,8 @@ Sparks identifies as an infovore himself, regularly pulling books from shelves d
 Years ago, Keith Rabois shared a principle that stuck with Sparks: **your calendar should reflect your priorities**. Most founder frustrations, slow hiring, misaligned team initiatives, stem from misaligned time management rather than strategy issues.
 
 ## Theory vs. Practice
+
+![Time blocking calendar example](/images/essays/time-blocking-calendar.png)
 
 **Theory:** When founders struggle, Sparks asks them to identify their top three business priorities for the next 3-6 months. Their calendars typically reveal the disconnect: hiring might be listed as priority one but only receives minimal calendar time.
 

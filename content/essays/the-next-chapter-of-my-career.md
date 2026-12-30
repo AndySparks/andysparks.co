@@ -2,9 +2,13 @@
 title: "The Next Chapter of My Career"
 date: "2020-09-03"
 description: "This week, I handed Holloway's CEO reins over to my co-founder, Josh Levy. As we built Holloway over the last four years, I got the chance to explore the depths"
-image: "/images/essays/wanderer.png"
-imageAlt: "Wanderer above the Sea of Fog by Caspar David Friedrich"
+image: "/images/essays/ink/traveler.webp"
+imageAlt: "A hiker looks across a valley filled with fog."
 oldPath: "/post/the-next-chapter-of-my-career"
+continuation:
+  when: "Six weeks later"
+  label: "Letting the Longing Do the Work"
+  slug: "let-the-longing-do-the-work"
 tags: ["career"]
 ---
 

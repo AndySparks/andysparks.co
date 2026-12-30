@@ -2,6 +2,8 @@
 title: "Hilarious Mistakes"
 date: "2019-12-08"
 description: "I loved video games in middle school. So when the Xbox came out, I made an appeal to my parents to purchase this glorious machine."
+image: "/images/essays/ink/mower.webp"
+imageAlt: "A boy surveys a lawnmower in an open garage."
 oldPath: "/post/hilarious-mistakes"
 tags: ["management"]
 ---

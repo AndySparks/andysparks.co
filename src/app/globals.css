@@ -1,56 +1,60 @@
 @import "tailwindcss";
 
+/* Use Inter 4.1 for directional arrows. Subset InterVariable.woff2
+   with pyftsubset --unicodes=U+2190-2199 --flavor=woff2 to retain its axes. */
+@font-face {
+  font-family: "Inter Arrow";
+  src: url("/fonts/inter-arrows.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+2190-2199;
+}
+
 /* ===== DESIGN TOKENS ===== */
 :root {
-  /* --- Colors: Greens (dominant) --- */
-  --color-evergreen: #2b3a24;
-  --color-forest: #3d4f2f;
-  --color-olive: #556b3a;
-  --color-leaf: #6e8a4a;
-  --color-spring: #8aaa5e;
-
-  /* --- Colors: Golds & Warm Accents --- */
-  --color-brass: #c9952c;
-  --color-gilt: #deb04a;
-  --color-firelight: #e8c76a;
-  --color-ember: #b85c2a;
-
-  /* --- Colors: Foundations --- */
-  --color-parchment: #f2ead4;
-  --color-warm-paper: #e5dabf;
-  --color-khaki: #c4b496;
-  --color-chocolate: #3b2f26;
-  --color-night: #1e1a16;
-
-  /* --- Colors: Cool Note --- */
-  --color-river: #6b8fa3;
-  --color-smoke: #8fb3c4;
-
+  /* Ink, paper and spot colors */
+  --color-heading: #30391c;
+  --color-action: #35411f;
+  --color-secondary: #626051;
+  --color-positive: #386149;
+  --color-soft: #d3d5bc;
+  --color-brass: #998044;
+  --color-accent: #55642e;
+  --color-highlight: #cab27c;
+  --color-tint: #edeedb;
+  --color-error: #a42b18;
+  --color-paper: #faf8ef;
+  --color-wash: #f1eedf;
+  --color-hairline: #b7b29a;
+  --color-text: #27291f;
+  --color-night: #1b1e11;
+  --color-slate: #47616a;
+  --color-mist: #bac9cd;
   /* --- Semantic Colors --- */
-  --color-background: var(--color-parchment);
-  --color-ink: var(--color-chocolate);
-  --color-ink-light: #5a5040;
-  --color-primary: var(--color-forest);
-  --color-accent: var(--color-brass);
-  --color-muted: var(--color-khaki);
-  --color-divider: #d4c9a8;
+  --color-background: var(--color-paper);
+  --color-ink: var(--color-text);
+  --color-ink-light: var(--color-secondary);
+  --color-primary: var(--color-action);
+  --color-muted: var(--color-hairline);
+  --color-divider: #d7d2bb;
 
   /* --- Typography --- */
-  --font-body: var(--font-fraunces), Georgia, "Times New Roman", serif;
-  --font-mono: var(--font-ibm-plex-mono), "Courier New", monospace;
+  --font-body: "Inter Arrow", var(--font-inter), Arial, sans-serif;
+  --font-ui: var(--font-body);
 
-  --type-display: 42px;
-  --type-h1: 32px;
-  --type-h2: 26px;
-  --type-h3: 22px;
-  --type-body: 20px;
+  --type-display: clamp(48px, 6vw, 76px);
+  --type-h1: clamp(40px, 5vw, 60px);
+  --type-h2: clamp(28px, 3vw, 34px);
+  --type-h3: 25px;
+  --type-body: clamp(17px, 2vw, 19px);
   --type-subtitle: 22px;
   --type-sm: 14px;
   --type-xs: 13px;
 
-  --leading-tight: 1.2;
-  --leading-snug: 1.35;
-  --leading-body: 1.6;
+  --leading-tight: 1.08;
+  --leading-snug: 1.22;
+  --leading-body: 1.7;
 
   /* --- Spacing (base 8) --- */
   --space-xs: 8px;
@@ -64,7 +68,7 @@
   /* --- Layout --- */
   --width-content: 640px;
   --width-prose: 720px;
-  --width-wide: 940px;
+  --width-wide: 1220px;
   --width-max: 1200px;
 
   /* --- Animation --- */
@@ -84,6 +88,7 @@ html {
 
 body {
   font-family: var(--font-body);
+  letter-spacing: -0.009em;
   font-size: var(--type-body);
   line-height: var(--leading-body);
   -webkit-font-smoothing: antialiased;
@@ -91,44 +96,65 @@ body {
 }
 
 /* ===== TYPOGRAPHY ===== */
+h1, h2, h3 { letter-spacing: -0.035em; text-wrap: balance; }
+
 h1 {
   font-size: var(--type-h1);
-  font-weight: 700;
+  font-weight: 500;
   line-height: var(--leading-tight);
-  color: var(--color-evergreen);
+  color: var(--color-heading);
 }
 
 h2 {
   font-size: var(--type-h2);
-  font-weight: 600;
+  font-weight: 500;
   line-height: var(--leading-snug);
-  color: var(--color-evergreen);
+  color: var(--color-heading);
 }
 
 h3 {
   font-size: var(--type-h3);
-  font-weight: 600;
+  font-weight: 500;
   line-height: var(--leading-snug);
-  color: var(--color-forest);
+  color: var(--color-action);
 }
 
 a {
   color: var(--color-primary);
   text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-color: color-mix(in srgb, var(--color-primary) 50%, transparent);
+  text-underline-offset: 0.19em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--color-brass);
   transition: text-decoration-color var(--duration-fast) var(--ease-default);
 }
 
 @media (hover: hover) and (pointer: fine) {
   a:hover {
-    text-decoration-color: var(--color-primary);
+    color: var(--color-accent);
+    text-decoration-color: currentColor;
+  }
+}
+
+/* Use the stronger link treatment in running copy and essay recommendations. */
+:is(.home-copy p, .static-page-content, .essay-content, .essay-related, .essay-intro, .about-colophon) a {
+  color: var(--color-accent);
+  text-decoration-thickness: 2px;
+}
+
+:is(.home-copy p, .static-page-content, .essay-content, .essay-related, .essay-intro, .about-colophon) a:focus-visible {
+  color: var(--color-heading);
+  text-decoration-color: currentColor;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :is(.home-copy p, .static-page-content, .essay-content, .essay-related, .essay-intro, .about-colophon) a:hover {
+    color: var(--color-heading);
   }
 }
 
 /* ===== SELECTION ===== */
 ::selection {
-  background-color: color-mix(in srgb, var(--color-forest) 20%, transparent);
+  background-color: color-mix(in srgb, var(--color-action) 20%, transparent);
 }
 
 /* ===== REDUCED MOTION ===== */
@@ -138,3 +164,6 @@ a {
     animation-duration: 0ms !important;
   }
 }
+
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
+code, pre { font-family: ui-monospace, monospace; }

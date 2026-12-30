@@ -2,8 +2,8 @@
 title: "How My Coaching Works"
 date: "2021-09-08"
 description: "The field of coaching has a ton of variability. So when I meet someone interested in working together, they inevitably have a lot of questions."
-image: "/images/essays/coaching-screenshot.png"
-imageAlt: "How my coaching works"
+image: "/images/essays/ink/map.webp"
+imageAlt: "Two hikers study a trail map together."
 oldPath: "/post/how-my-coaching-works"
 tags: ["coaching"]
 ---
@@ -15,6 +15,8 @@ tags: ["coaching"]
 The field of coaching has a ton of variability. Some folks woke up one day and decided to be a coach, others have a Ph.D. in psychology, others are academics, and so on. So when I meet someone interested in working together, they inevitably have a lot of questions. Below, you'll find a bit of context on me and how I got here followed by a set of the most frequently asked questions and my answers.
 
 ## A bit on me
+
+![Andy on a video call](/images/essays/coaching-screenshot.png)
 
 I'll start with a bit on my career *before* I became an executive coach to startup founders and follow that with a bit on how I went from entrepreneur to coach.
 

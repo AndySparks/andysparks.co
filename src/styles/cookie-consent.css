@@ -8,7 +8,7 @@
   align-items: center;
   gap: var(--space-sm);
   padding: var(--space-sm);
-  background: var(--color-warm-paper);
+  background: var(--color-wash);
   border: 1px solid var(--color-divider);
   border-radius: 4px;
   box-shadow: 0 2px 8px rgba(30, 26, 22, 0.1);
@@ -17,7 +17,7 @@
 
 .cookie-banner-text {
   flex: 1;
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   color: var(--color-ink-light);
   line-height: 1.4;
@@ -37,7 +37,7 @@
 
 .cookie-banner-decline,
 .cookie-banner-accept {
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   font-weight: 600;
   padding: 6px 12px;
@@ -64,8 +64,8 @@
 }
 
 .cookie-banner-accept {
-  background: var(--color-forest);
-  color: var(--color-parchment);
+  background: var(--color-action);
+  color: var(--color-paper);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -74,7 +74,7 @@
   }
 
   .cookie-banner-accept:hover {
-    background: var(--color-evergreen);
+    background: var(--color-heading);
   }
 }
 
@@ -87,4 +87,10 @@
   .cookie-banner-actions {
     justify-content: flex-end;
   }
+}
+
+/* Keep keyboard focus clear of the floating notice, even at high zoom. */
+body:has(:focus-visible):not(:has(.cookie-banner :focus-visible)) .cookie-banner {
+  position: static;
+  margin: var(--space-sm);
 }

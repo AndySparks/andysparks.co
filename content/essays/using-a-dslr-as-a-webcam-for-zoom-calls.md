@@ -2,8 +2,8 @@
 title: "Using a DSLR as a Webcam for Zoom Calls"
 date: "2020-12-21"
 description: "My camera setup, desk accessories, and tips for using a Sony Alpha a6400 DSLR as a webcam for Zoom calls."
-image: "/images/essays/dslr-webcam-setup.jpeg"
-imageAlt: "Andy Sparks' DSLR webcam setup"
+image: "/images/essays/ink/camera.webp"
+imageAlt: "A desktop camera, monitor and microphone."
 oldPath: "/post/using-a-dslr-as-a-webcam-for-zoom-calls"
 tags: ["career"]
 ---
@@ -16,6 +16,8 @@ tags: ["career"]
 - **Other Accessories Needed:** You'll need a [power adapter](https://www.amazon.com/gp/product/B0744JGWQR/ref=ppx_yo_dt_b_asin_title_o06_s01?ie=UTF8&psc=1), [Micro HDMI to HDMI](https://www.amazon.com/gp/product/B0060AU5MW/ref=ppx_yo_dt_b_asin_title_o06_s01?ie=UTF8&psc=1), [SD Card](https://www.amazon.com/gp/product/B07H9DVLBB/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1) (camera won't work without it even though you aren't saving zoom calls to it), and a [USB C Hub](https://www.amazon.com/gp/product/B079GSMZ7G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1).
 
 ## My Desk Setup
+
+![Andy Sparks' DSLR webcam setup](/images/essays/dslr-webcam-setup.jpeg)
 
 - **[Grovemade](https://grovemade.com/):** This is a Portland based company that makes incredible desk products. I have a lot of their stuff on my desk for organization and their aesthetics.
 - **Monitor 1:** [LG UltraFine 4K](https://www.apple.com/shop/product/HMUA2VC/A/lg-ultrafine-4k-display).

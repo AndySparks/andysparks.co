@@ -1,146 +1,54 @@
-.essays-page {
-  padding-top: var(--space-xl);
-  padding-bottom: var(--space-xl);
-}
+.essays-page { padding-block: var(--space-lg) var(--space-xl); }
+.essays-page h1 { margin-bottom: var(--space-md); }
 
-.essays-page h1 {
+.essay-intro {
+  max-width: 36em;
   margin-bottom: var(--space-lg);
+  font-size: var(--type-subtitle);
+  line-height: 1.53;
+  letter-spacing: -.015em;
+  text-wrap: pretty;
 }
 
-/* ===== Featured essay ===== */
-.essay-featured {
-  display: block;
-  text-decoration: none;
-  border-bottom: 1px solid var(--color-divider);
-  padding-bottom: var(--space-md);
-  margin-bottom: var(--space-lg);
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .essay-featured:hover .essay-featured-title {
-    color: var(--color-forest);
-  }
-
-  .essay-featured:hover .essay-featured-image img {
-    transform: scale(1.02);
-  }
-}
-
-.essay-featured-image {
-  position: relative;
-  border-radius: 4px;
-  overflow: hidden;
-  margin-bottom: var(--space-sm);
-  aspect-ratio: 2 / 1;
-}
-
-.essay-featured-image img {
-  object-fit: cover;
-  transition: transform var(--duration-motion) var(--ease-out);
-}
-
-.essay-featured-date {
-  font-family: var(--font-mono);
-  font-size: var(--type-xs);
-  color: var(--color-ink-light);
-  margin-bottom: var(--space-xs);
-}
-
-.essay-featured-title {
-  font-size: var(--type-h2);
-  font-weight: 700;
-  line-height: var(--leading-snug);
-  color: var(--color-evergreen);
-  margin-bottom: var(--space-xs);
-  transition: color var(--duration-fast) var(--ease-default);
-}
-
-.essay-featured-description {
-  font-size: var(--type-body);
-  color: var(--color-ink-light);
-  line-height: var(--leading-body);
-  max-width: var(--width-content);
-}
-
-/* ===== Card grid ===== */
-.essay-grid {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: var(--space-md);
-}
-
-.essay-card {
-}
-
-.essay-card-link {
-  text-decoration: none;
-  display: block;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .essay-card-link:hover .essay-card-title {
-    color: var(--color-forest);
-  }
-
-  .essay-card-link:hover .essay-card-image img {
-    transform: scale(1.02);
-  }
-}
-
-.essay-card-image {
-  position: relative;
-  border-radius: 4px;
-  overflow: hidden;
-  margin-bottom: var(--space-sm);
-  aspect-ratio: 3 / 2;
-}
-
-.essay-card-image img {
-  object-fit: cover;
-  transition: transform var(--duration-motion) var(--ease-out);
-}
-
-.essay-card-body {
-  padding-bottom: var(--space-sm);
-}
-
-.essay-card-date {
-  font-family: var(--font-mono);
-  font-size: var(--type-xs);
-  color: var(--color-ink-light);
-  margin-bottom: 4px;
-}
-
-.essay-card-title {
-  font-size: var(--type-h3);
-  font-weight: 600;
-  line-height: var(--leading-snug);
-  color: var(--color-evergreen);
-  margin-bottom: var(--space-xs);
-  transition: color var(--duration-fast) var(--ease-default);
-}
-
-.essay-card-description {
+.archive-publication {
+  display: inline-block;
+  margin-left: 14px;
+  color: var(--color-secondary);
   font-size: var(--type-sm);
-  color: var(--color-ink-light);
-  line-height: 1.5;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+.archive-publication span { color: var(--color-accent); }
+@media (max-width: 960px) {
+  .archive-publication { display: block; margin: 5px 0 0; }
 }
 
-/* ===== Mobile: single column ===== */
-@media (max-width: 640px) {
-  .essay-grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-sm);
-  }
-
-  .essay-featured-title {
-    font-size: var(--type-h3);
-  }
+.archive-year time {
+  font: 500 14px/1.6 var(--font-ui);
+  color: var(--color-secondary);
+  white-space: nowrap;
+}
+.archive-year {
+  border-top: 1px solid var(--color-heading);
+  display: grid;
+  grid-template-columns: 20% 1fr;
+  margin-bottom: var(--space-xl);
+}
+.archive-year h2 { padding-top: 18px; font-variant-numeric: lining-nums; }
+.archive-year li + li { border-top: 1px solid var(--color-divider); }
+.archive-year a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  line-height: 1.3;
+  font-size: var(--type-h3);
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  padding-block: var(--space-sm);
+}
+@media (max-width: 720px) {
+  .archive-year { display: block; }
+  .essay-intro { font-size: var(--type-body); }
+  .archive-year a { font-size: var(--type-body); }
 }

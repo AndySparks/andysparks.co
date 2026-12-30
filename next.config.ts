@@ -119,6 +119,10 @@ function buildRedirects() {
 }
 
 const nextConfig: NextConfig = {
+  // Previously shared previews may still request the original image path.
+  async rewrites() {
+    return [{ source: "/share/home.jpg", destination: "/share/home-goose.jpg" }];
+  },
   async redirects() {
     return buildRedirects();
   },

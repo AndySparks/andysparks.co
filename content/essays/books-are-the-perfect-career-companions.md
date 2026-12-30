@@ -2,6 +2,8 @@
 title: "Books: The Perfect Career Companions"
 date: "2019-06-08"
 description: "When I was nineteen, a friend and I started brewing beer. I headed to Barnes & Noble and asked the gentleman at the counter if there were any books"
+image: "/images/essays/ink/brewing.webp"
+imageAlt: "A glass brewing vessel stands beside hops and an open book."
 oldPath: "/post/books-are-the-perfect-career-companions"
 tags: ["career"]
 ---

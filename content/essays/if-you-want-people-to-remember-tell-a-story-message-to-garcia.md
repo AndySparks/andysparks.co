@@ -2,8 +2,8 @@
 title: "If You Want People to Remember, Tell a Story"
 date: "2024-08-27"
 description: "In my work as an executive coach, I too often see leaders get frustrated when their team fails to understand a core value. A good story changes that."
-image: "/images/essays/letter-to-garcia.png"
-imageAlt: "A Message to Garcia"
+image: "/images/essays/ink/courier.webp"
+imageAlt: "A courier carries a letter along a mountain trail above the coast."
 oldPath: "/p/if-you-want-people-to-remember-tell-a-story-message-to-garcia"
 tags: ["management"]
 ---

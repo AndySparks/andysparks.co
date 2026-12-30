@@ -13,7 +13,7 @@ export default function NotFound() {
         <h1
           style={{
             fontSize: "var(--type-display)",
-            color: "var(--color-evergreen)",
+            color: "var(--color-heading)",
             marginBottom: "var(--space-sm)",
           }}
         >

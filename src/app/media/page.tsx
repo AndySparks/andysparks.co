@@ -1,3 +1,5 @@
+import { sharing } from "@/lib/sharing";
+import { MediaBio } from "@/components/MediaBio";
 import { Container } from "@/components/Container";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { getPageContent } from "@/lib/pages";
@@ -7,17 +9,14 @@ import "../../styles/static-page.css";
 export const metadata = {
   title: "Media",
   description:
-    "Podcast appearances, interviews, and media features with Andy Sparks.",
-  alternates: {
-    canonical: "/media",
-  },
+    "Andy Sparks’ bio, downloadable headshot, podcast appearances and interviews.",
+  ...sharing("/media", "home"),
 };
 
 const appearances = [
   { name: "The Inner Frontier", url: "https://castro.fm/episode/Eo5lSC", year: 2022 },
   { name: "The Passion People Podcast", url: "https://open.spotify.com/episode/09AhANikVnI8uqJcswTWsw?si=8vZ0OuFkRJyFZKaS2lPQDQ", year: 2021 },
   { name: "Forward Thinking Founders", url: "https://ftf.matsherman.com/episodes/056-andy-sparks-holloway-on-the-future-of-books", year: 2020 },
-  { name: "Tech Talks Daily", url: "https://techblogwriter.co.uk/holloway/", year: 2020 },
   { name: "Boundless", url: "https://think-boundless.com/andy-sparks/", year: 2019 },
   { name: "Crazy Wisdom", url: "https://podcasts.apple.com/gb/podcast/andy-sparks-how-do-you-write-clearly-for-business/id1354589767?i=1000444285877", year: 2019 },
   { name: "Upside FM (SXSW 2019)", url: "https://upside.fm/sxsw-2019/", year: 2019 },
@@ -32,6 +31,8 @@ const appearances = [
 export default function MediaPage() {
   const page = getPageContent("media");
   if (!page) return null;
+  const bio = getPageContent("media-bio");
+  if (!bio) throw new Error("Missing media bio");
 
   return (
     <section className="static-page">
@@ -46,6 +47,10 @@ export default function MediaPage() {
         <div className="static-page-content">
           <MDXRemote source={page.content} />
         </div>
+        <MediaBio>
+          <MDXRemote source={bio.content} />
+        </MediaBio>
+        <h2 className="appearances-heading">Interviews &amp; appearances</h2>
         <table className="media-table">
           <thead>
             <tr>

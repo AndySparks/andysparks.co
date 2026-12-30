@@ -2,6 +2,8 @@
 title: "On Confidence"
 date: "2019-01-02"
 description: "I doubt myself a lot. Everyone is totally just winging it, all the time is one of my favorite articles ever. It makes me feel far less alone with my fears."
+image: "/images/essays/ink/diver.webp"
+imageAlt: "A diver looks down at the pool from the end of a high board."
 oldPath: "/post/confidence"
 tags: ["founder-leadership"]
 ---

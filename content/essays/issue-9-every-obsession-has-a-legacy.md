@@ -2,13 +2,11 @@
 title: "The Roots of Your Obsession"
 date: "2022-11-13"
 description: "What do you find so interesting that it out-competes Netflix for your attention? Every obsession has a legacy, and we can choose to embrace it."
-image: "/images/essays/obsession-tree.png"
-imageAlt: "The obsession tree"
+image: "/images/essays/ink/observatory.webp"
+imageAlt: "An old tree wraps its roots around an observatory."
 oldPath: "/hoo-boy/issue-9-every-obsession-has-a-legacy"
 tags: ["career"]
 ---
-
-# The Roots of Your Obsession
 
 What do you find **so interesting** that it out-competes Netflix for your attention?
 
@@ -36,6 +34,8 @@ People who find something to be monomaniacally preoccupied with, something that 
 [Gallup](https://www.gallup.com/workplace/388481/employee-engagement-drops-first-year-decade.aspx) reports only 34% of U.S. employees feel engaged at work, and I can't help but wonder if some of that has to do with heaps of monomaniacal preoccupations awaiting claiming. This week I'm going to skip over how one _finds_ an obsession and skip straight to what to do with one once you've found one.
 
 ## Big Idea #9: The Obsession Tree
+
+![The obsession tree](/images/essays/obsession-tree.png)
 
 ### Theory
 

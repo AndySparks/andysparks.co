@@ -2,13 +2,11 @@
 title: "Conducting a Time Audit"
 date: "2023-02-26"
 description: "Dee Hock believed great managers should allocate 50% of time managing themselves. To manage yourself effectively, begin by examining how you spend your time."
-image: "/images/essays/time-audit-small.png"
-imageAlt: "Time audit"
+image: "/images/essays/ink/ledger.webp"
+imageAlt: "Sand falls through an hourglass on an open ledger."
 oldPath: "/hoo-boy/issue-15-audit-your-time-dont-waste-it"
 tags: ["founder-leadership"]
 ---
-
-# Conducting a Time Audit
 
 ### A Question
 

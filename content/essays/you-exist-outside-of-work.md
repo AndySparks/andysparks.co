@@ -2,6 +2,8 @@
 title: "You Exist Outside of Work"
 date: "2019-05-25"
 description: "There's this perverted idea that taking time to rest is an indulgence, like catching our breath over the weekend is the equivalent of eating a swimming pool"
+image: "/images/essays/ink/kite.webp"
+imageAlt: "A man flies a kite on a grassy hill."
 oldPath: "/post/you-exist-outside-of-work"
 tags: ["career"]
 ---

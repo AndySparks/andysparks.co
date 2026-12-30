@@ -1,3 +1,4 @@
+import { sharing } from "@/lib/sharing";
 import { Container } from "@/components/Container";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { getPageContent } from "@/lib/pages";
@@ -5,12 +6,10 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import "../../../styles/static-page.css";
 
 export const metadata = {
-  title: "Kicking Off Coaching",
+  title: "Our First Coaching Session",
   description:
-    "What to expect when we start working together: agendas, commitments, confidentiality, and how sessions run.",
-  alternates: {
-    canonical: "/coaching/kick-off",
-  },
+    "How to prepare for your first hour with Andy Sparks, what stays confidential, and what happens between sessions.",
+  ...sharing("/coaching/kick-off", "coaching"),
 };
 
 export default function CoachingKickOffPage() {
@@ -23,7 +22,7 @@ export default function CoachingKickOffPage() {
         items={[
           { name: "Home", url: "https://andysparks.co" },
           { name: "Executive Coaching", url: "https://andysparks.co/coaching" },
-          { name: "Kicking Off Coaching", url: "https://andysparks.co/coaching/kick-off" },
+          { name: "Our First Coaching Session", url: "https://andysparks.co/coaching/kick-off" },
         ]}
       />
       <Container wide>

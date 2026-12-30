@@ -2,13 +2,11 @@
 title: "Why Every Startup Hires the Wrong Sales Leader First"
 date: "2023-01-22"
 description: "The Sales Learning Curve from Mark Leslie and Charles Holloway's 2006 HBR paper is essential reading for startup founders planning sales organization growth."
-image: "/images/essays/hoo-boy-13.png"
-imageAlt: "Hoo Boy Issue 13"
+image: "/images/essays/ink/surveyor.webp"
+imageAlt: "A lone surveyor maps an uncharted mountain pass."
 oldPath: "/hoo-boy/issue-13-the-entirely-avoidable-super-duper-expensive-sales-mistake"
 tags: ["startup-strategy"]
 ---
-
-# Why Every Startup Hires the Wrong Sales Leader First
 
 ### Opening Question
 > "How many of the voices in my head belong to others around me, and do I like that or not?"

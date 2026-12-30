@@ -2,8 +2,8 @@
 title: "Exceptional People are Wonderful and I'd Like to Have More of Them"
 date: "2025-04-04"
 description: "Are exceptional people rare flukes we're lucky to stumble across, or are there a lot more of them out there, just waiting for a bit of sun?"
-image: "/images/essays/exceptional-people.png"
-imageAlt: "Exceptional people"
+image: "/images/essays/ink/oak.webp"
+imageAlt: "One spreading oak stands out from a row of trees beside a lake."
 oldPath: "/p/more-exceptional-people-please"
 tags: ["career"]
 ---

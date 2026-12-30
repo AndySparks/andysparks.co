@@ -1,10 +1,14 @@
 ---
 title: "Captain's Log: December 2020"
+continuation:
+  when: "April 2021"
+  label: "Why I stopped writing Ask Jerry"
+  slug: "life-update-april-2021"
 tags: ["career"]
 date: "2020-12-28"
 description: "Each of us needs our own village of people, and 2020 has made that particularly hard. Even before COVID, I would often cite a quote from Kurt Vonnegut."
-image: "/images/essays/letters-6-header.png"
-imageAlt: "Letters issue 6 header"
+image: "/images/essays/ink/village.webp"
+imageAlt: "Light spills from the windows of a hillside village."
 oldPath: "/post/life-update-december-2020"
 ---
 
@@ -27,6 +31,8 @@ So I guess I'll keep doing this for a while.
 As I sat down to write, wiggling my fingers to loosen 'em up, I realized the last six weeks have been some of the most exciting and productive of my life. Not only have I made a lot of progress, I've learned enough to transform my thinking on more than one subject.
 
 ## Short Updates
+
+![Letters issue 6 header](/images/essays/letters-6-header.png)
 
 - **Coaching**: Over the last six weeks, I went from having ~8 coaching clients to having 17. I'm almost at my max. A huge thank you goes out to [Kevin Lee](https://twitter.com/kevinleeme), who graciously referred a boatload of people to me after his [thread](https://twitter.com/kevinleeme/status/1317519904468201472?s=12) on the value of coaching. I did not expect to grow this brand new business so quickly. It's incredibly cool that learning to be a coach teaches you so much about yourself, and it's useful at home, too. The school I'm starting in January, [The Hudson Institute](https://hudsoninstitute.com/), has a saying (even the title of a book), [Self as Coach, Self as Leader](https://bookshop.org/books/self-as-coach-self-as-leader-developing-the-best-in-you-to-develop-the-best-in-others/9781119562559). It starts with you. How you show up. And every time I open a coaching book or start a session, I now know I'm about to learn something about myself. I feel like I've gotten 5 years of personal reflection and growth packed into three months.
 

@@ -2,6 +2,8 @@
 title: "Keepers"
 date: "2019-11-24"
 description: "Work, as we often think about it, is a place to get things done, to put food on the table, to make that bread. But for me, work has also been the place I've met my closest friends."
+image: "/images/essays/ink/supper.webp"
+imageAlt: "Five friends laugh around a supper table under strings of lights in the redwoods."
 oldPath: "/post/keepers"
 tags: ["career"]
 ---

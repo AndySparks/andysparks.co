@@ -2,13 +2,15 @@
 title: "Great Managers Manage Themselves First"
 date: "2022-09-18"
 description: "Dee Hock, Visa's founder, challenged conventional management wisdom by advocating that managers should dedicate approximately half their time to self-management."
-image: "/images/essays/self-awareness-emotional-management.png"
-imageAlt: "Self-awareness and emotional management diagram"
+image: "/images/essays/ink/reflection.webp"
+imageAlt: "A hiker studies a reflection in a mountain lake."
 oldPath: "/hoo-boy/issue-5-non-obvious-management-responsibility"
+continuation:
+  when: "February 2023"
+  label: "How to audit your time"
+  slug: "issue-15-audit-your-time-dont-waste-it"
 tags: ["founder-leadership","management"]
 ---
-
-# Great Managers Manage Themselves First
 
 The etymology of "manager" traces back to early modern French *manege*, meaning to handle or train a horse. While amusing, this linguistic origin reveals an outdated paradigm: that management inherently involves controlling subordinates rather than developing mutual respect.
 
@@ -26,6 +28,8 @@ The framework draws from Martin Heidegger's concepts of *transparency* (habitual
 6. **Observe behavioral impact** on yourself and others
 
 The six-step model demonstrates how extended chains of perception, emotion, and behavior create consequences. Self-awareness enables leaders to interrupt destructive patterns before they damage relationships or outcomes.
+
+![Self-awareness and emotional management diagram](/images/essays/self-awareness-emotional-management.png)
 
 ## Reads & Resources
 

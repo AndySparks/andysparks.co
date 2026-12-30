@@ -2,22 +2,22 @@
 type: roadmap
 scope: andysparks.co
 status: active
-last_updated: 2026-04-27
+last_updated: 2026-12-30
 ---
 
 # andysparks.co — Roadmap
 
 Rolling punch list (Now / Next / Blocked / Someday). Loaded into Claude sessions automatically via `CLAUDE.md`.
 
-Active design context: redesign spec at `docs/superpowers/specs/2026-03-28-andysparks-site-redesign.md`. "Serious aims, playful methods" — Tolkien-inspired earth-tone design with Fraunces typography. Next.js 16 + Tailwind 4 + Resend + GA4. Vercel-deployed.
+Next.js 16, Tailwind 4, Resend and GA4. Hosted on Vercel.
 
 ## Now
 
-_Andy to fill in — current redesign phase + talks feature state._
+The December redesign is live with a photographic homepage, six About chapters, founder coaching, Teaching and the essay archive.
 
 ## Next
 
-_Andy to fill in._
+Add class slides to Teaching when they’re ready.
 
 ## Blocked
 

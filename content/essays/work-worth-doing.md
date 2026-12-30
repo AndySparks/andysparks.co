@@ -2,6 +2,8 @@
 title: "Work Worth Doing"
 date: "2019-09-07"
 description: "When work is a choice, why the hell do some people choose to do it? Why would someone with $2M, $50M, or $800M in the bank choose to do the kinds of daily tasks"
+image: "/images/essays/ink/orchard.webp"
+imageAlt: "Two people plant a young tree in an orchard."
 oldPath: "/post/work-worth-doing"
 tags: ["career"]
 ---

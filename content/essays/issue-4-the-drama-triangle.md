@@ -2,17 +2,17 @@
 title: "A Model for Cutting Down on Gossip and Drama at Work"
 date: "2022-09-04"
 description: "Andy Sparks explores the Drama Triangle, a psychological framework developed by Dr. Stephen Karpman in 1972 that explains how interpersonal conflicts emerge."
-image: "/images/essays/drama-triangle.png"
-imageAlt: "The Drama Triangle diagram"
+image: "/images/essays/ink/puppets.webp"
+imageAlt: "Three marionettes hang from a triangular control."
 oldPath: "/hoo-boy/issue-4-the-drama-triangle"
 tags: ["management"]
 ---
 
-# A Model for Cutting Down on Gossip and Drama at Work
-
 Andy Sparks explores the Drama Triangle, a psychological framework developed by Dr. Stephen Karpman in 1972 that explains how interpersonal conflicts emerge when people unconsciously adopt one of three dramatic roles: Victim, Rescuer, or Prosecutor.
 
 ## The Drama Triangle Framework
+
+![The Drama Triangle diagram](/images/essays/drama-triangle.png)
 
 ### The Three Roles
 
