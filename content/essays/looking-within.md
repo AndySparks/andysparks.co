@@ -2,7 +2,13 @@
 title: "Looking Within"
 date: "2019-02-24"
 description: "Answers to what we're optimizing for can be troublesome. They're often not even the real answers."
+image: "/images/essays/ink/manhattan.webp"
+imageAlt: "A face reflected in a window above the Manhattan skyline."
 oldPath: "/post/looking-within"
+continuation:
+  when: "Six days later"
+  label: "A Non-Dystopian View of Work"
+  slug: "a-non-dystopian-view-of-work"
 tags: ["founder-leadership"]
 ---
 

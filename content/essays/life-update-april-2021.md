@@ -2,8 +2,8 @@
 title: "Captain's Log: April 2021"
 date: "2021-04-14"
 description: "Last week, we announced that paperback and hardcover copies of my book, The Holloway Guide to Raising Venture Capital, are available on Amazon."
-image: "/images/essays/life-update-april-2021.jpeg"
-imageAlt: "Life update April 2021"
+image: "/images/essays/ink/bookbinder.webp"
+imageAlt: "Freshly bound books beside a bookbinder’s press."
 oldPath: "/post/life-update-april-2021"
 tags: ["career"]
 ---
@@ -13,6 +13,8 @@ tags: ["career"]
 > Steven Pressfield, *The War of Art*, (p. 95)
 
 Last week, we announced that paperback and hardcover copies of my book, *The Holloway Guide to Raising Venture Capital*, are available on [Amazon](https://www.amazon.com/Holloway-Guide-Raising-Venture-Capital/dp/1952120098/).
+
+![Life update April 2021](/images/essays/life-update-april-2021.jpeg)
 
 It was an exciting day for all the obvious reasons. Holding a physical copy of something I worked on for years, the thing *looks* and *feels* beautiful, and the beaming pride from Mom and Dad didn't hurt.
 

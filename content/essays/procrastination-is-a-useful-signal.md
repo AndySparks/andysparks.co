@@ -2,6 +2,8 @@
 title: "Procrastination is a Useful Signal"
 date: "2019-10-20"
 description: "Yoda said, 'Do or do not,' but do I did not. This week's Good Work is one week late and about procrastination."
+image: "/images/essays/ink/plates.webp"
+imageAlt: "A sparrow perches on a precarious stack of plates."
 oldPath: "/post/procrastination-is-a-useful-signal"
 tags: ["founder-leadership"]
 ---

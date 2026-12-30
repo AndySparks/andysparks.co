@@ -2,13 +2,11 @@
 title: "If Someone Quits, Who Will Replace Them?"
 date: "2022-10-30"
 description: "Exceptional managers cultivate relationships with talented professionals well before job openings materialize. This is the art of bench building."
-image: "/images/essays/bench-building.png"
-imageAlt: "Building a bench for hiring"
+image: "/images/essays/ink/dugout.webp"
+imageAlt: "A baseball glove and ball rest on an empty bench."
 oldPath: "/hoo-boy/issue-8-want-to-hire-great-people-learn-to-build-a-bench"
 tags: ["management"]
 ---
-
-# If Someone Quits, Who Will Replace Them?
 
 Welcome to Issue #8!
 
@@ -27,6 +25,8 @@ In April and May 2022, Sparks established three objectives:
 The *Hoo Boy* newsletter has grown from 132 initial subscribers (late July) to 323 subscribers. The publication maintains a 59% open rate and 14% click rate.
 
 ## Big Idea #8: Bench Building
+
+![Building a bench for hiring](/images/essays/bench-building.png)
 
 **Core Concept:** Exceptional managers cultivate relationships with talented professionals well before job openings materialize.
 

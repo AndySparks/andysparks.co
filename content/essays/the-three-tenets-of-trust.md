@@ -2,6 +2,8 @@
 title: "The Three Tenets of Trust"
 date: "2019-09-29"
 description: "Trust is made up of three things: sincerity, reliability, and competence. And trust crumbles at anything less than having all three."
+image: "/images/essays/ink/rope.webp"
+imageAlt: "Three strands of a heavy rope come apart at the end."
 oldPath: "/post/the-three-tenets-of-trust"
 tags: ["management"]
 ---

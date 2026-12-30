@@ -1,3 +1,4 @@
+import { sharing } from "@/lib/sharing";
 import { Container } from "@/components/Container";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { getPageContent } from "@/lib/pages";
@@ -8,9 +9,7 @@ export const metadata = {
   title: "Coaching Logistics",
   description:
     "Fees, availability, cadence, cancellations, and billing for executive coaching with Andy Sparks.",
-  alternates: {
-    canonical: "/coaching/logistics",
-  },
+  ...sharing("/coaching/logistics", "coaching"),
 };
 
 export default function CoachingLogisticsPage() {

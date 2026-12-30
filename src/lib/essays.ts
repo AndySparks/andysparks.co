@@ -14,6 +14,7 @@ export type Essay = {
   image?: string;
   imageAlt?: string;
   tags?: string[];
+  continuation?: EssayFrontmatter["continuation"];
   content: string;
 };
 
@@ -39,6 +40,7 @@ export function getAllEssays(): EssayMeta[] {
         image: meta.image,
         imageAlt: meta.imageAlt,
         tags: meta.tags,
+        continuation: meta.continuation,
       };
     });
 
@@ -64,6 +66,7 @@ export function getEssayBySlug(slug: string): Essay | null {
     image: meta.image,
     imageAlt: meta.imageAlt,
     tags: meta.tags,
+    continuation: meta.continuation,
     content,
   };
 }
@@ -78,10 +81,12 @@ export function getAllEssaySlugs(): string[] {
 export function getRelatedEssays(slug: string, limit = 3): EssayMeta[] {
   const all = getAllEssays();
   const current = all.find((e) => e.slug === slug);
-  if (!current?.tags?.length) return all.filter((e) => e.slug !== slug).slice(0, limit);
+  const candidates = all.filter(
+    (e) => e.slug !== slug && e.slug !== current?.continuation?.slug
+  );
+  if (!current?.tags?.length) return candidates.slice(0, limit);
 
-  const scored = all
-    .filter((e) => e.slug !== slug)
+  const scored = candidates
     .map((e) => {
       const shared = (e.tags || []).filter((t) => current.tags!.includes(t)).length;
       return { essay: e, score: shared };

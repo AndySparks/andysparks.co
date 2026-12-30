@@ -1,17 +1,21 @@
 "use client";
 
+import { track } from "@/lib/analytics";
 import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 import Script from "next/script";
 import { Container } from "@/components/Container";
 import "../../styles/static-page.css";
 import "../../styles/contact.css";
+
+const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
 declare global {
   interface Window {
     turnstile?: {
       render: (
         container: string | HTMLElement,
-        options: { sitekey: string; appearance: string; callback: (token: string) => void }
+        options: { sitekey: string; appearance: string; callback: (token: string) => void; "expired-callback": () => void; "error-callback": () => void }
       ) => string;
       reset: (widgetId: string) => void;
     };
@@ -19,15 +23,23 @@ declare global {
 }
 
 export default function ContactPage() {
-  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
+  const [status, setStatus] = useState<"idle" | "sending" | "preview" | "sent" | "error">(
     "idle"
   );
   const [turnstileToken, setTurnstileToken] = useState("");
+  const [verificationFailed, setVerificationFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const widgetIdRef = useRef<string | null>(null);
   const turnstileContainerRef = useRef<HTMLDivElement>(null);
 
+  function verificationError() {
+    setTurnstileToken("");
+    setVerificationFailed(true);
+  }
+
   function renderTurnstile() {
     if (
+      siteKey &&
       window.turnstile &&
       turnstileContainerRef.current &&
       !widgetIdRef.current
@@ -35,20 +47,38 @@ export default function ContactPage() {
       widgetIdRef.current = window.turnstile.render(
         turnstileContainerRef.current,
         {
-          sitekey: process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "",
+          sitekey: siteKey,
           appearance: "interaction-only",
-          callback: (token: string) => setTurnstileToken(token),
+          callback: (token: string) => {
+            setVerificationFailed(false);
+            setTurnstileToken(token);
+          },
+          "error-callback": verificationError,
+          "expired-callback": () => setTurnstileToken(""),
         }
       );
     }
   }
 
   useEffect(() => {
-    renderTurnstile();
-  }, []);
+    if (!siteKey || turnstileToken || verificationFailed) return;
+    const timer = window.setTimeout(() => setVerificationFailed(true), 15000);
+    return () => window.clearTimeout(timer);
+  }, [turnstileToken, verificationFailed, attempt]);
+
+  function retryVerification() {
+    setVerificationFailed(false);
+    if (!window.turnstile) setAttempt(n => n + 1);
+    if (window.turnstile && widgetIdRef.current) {
+      window.turnstile.reset(widgetIdRef.current);
+    } else if (window.turnstile) {
+      renderTurnstile();
+    }
+  }
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (status === "sending" || !turnstileToken) return;
     setStatus("sending");
 
     const form = e.currentTarget;
@@ -68,61 +98,55 @@ export default function ContactPage() {
         body: JSON.stringify(data),
       });
 
-      if (res.ok) {
+      if (!res.ok) throw new Error("Message failed");
+      const result = await res.json();
+      if (result.preview) setStatus("preview");
+      else if (result.success) {
         setStatus("sent");
-        form.reset();
-      } else {
-        setStatus("error");
-        if (window.turnstile && widgetIdRef.current) {
-          window.turnstile.reset(widgetIdRef.current);
-          setTurnstileToken("");
-        }
-      }
+        if (!data.website) track("contact_sent");
+      } else throw new Error("Message not confirmed");
     } catch {
       setStatus("error");
+      setTurnstileToken("");
+      if (window.turnstile && widgetIdRef.current) {
+        window.turnstile.reset(widgetIdRef.current);
+      }
     }
   }
 
   return (
     <section className="static-page">
-      <Script
-        src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+      {siteKey && <Script
+        key={attempt}
+        src={`https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit${attempt ? "&retryId=" + attempt : ""}`}
+        onError={verificationError}
         onReady={renderTurnstile}
-      />
+      />}
       <Container wide>
         <h1>Contact</h1>
         <div className="static-page-content contact-body">
           <p>
-            The best way to get in touch is email. You can reach me at:
-            <br />
-            <a href="mailto:hi@andysparks.co">hi@andysparks.co</a>
+            Email me at <a href="mailto:hi@andysparks.co">hi@andysparks.co</a> or find me on{" "}
+            <a href="https://x.com/andysparks">X</a>.
           </p>
 
           <p>
-            You can also find me on Twitter:
-            <br />
-            <a
-              href="https://x.com/andysparks"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              @andysparks
-            </a>
+            Interested in <Link href="/coaching">coaching</Link>? Tell me a little about your company and what’s got you looking for a coach. We’ll start with a free 45-minute consultation.
           </p>
-
           <p>
-            If you&rsquo;re interested in working with me as a coach, you can
-            send me an email or fill out the form below.
+            Inviting me to <Link href="/media">speak or join your podcast</Link>? I’d love to hear about your audience, the topic, and the date you have in mind.
           </p>
 
-          {status === "sent" ? (
+          {!siteKey ? null : status === "sent" || status === "preview" ? (
             <div className="contact-success">
-              <p>
-                <strong>Message sent!</strong> I&rsquo;ll get back to you soon.
-              </p>
+              {status === "preview" ? (
+                <p role="status">Preview only. No message was sent.</p>
+              ) : (
+                <p role="status"><strong>Message sent!</strong> I&rsquo;ll get back to you soon.</p>
+              )}
             </div>
           ) : (
-            <form className="contact-form" onSubmit={handleSubmit}>
+            <form method="post" action="/api/contact" className="contact-form" onSubmit={handleSubmit}>
               {/* Honeypot — hidden from humans, bots fill it in */}
               <div className="contact-hp" aria-hidden="true">
                 <label htmlFor="contact-website">Website</label>
@@ -158,6 +182,12 @@ export default function ContactPage() {
 
               <div ref={turnstileContainerRef} className="contact-turnstile" />
 
+              {verificationFailed && (
+                <div className="contact-error" role="alert">
+                  Verification didn’t finish. You can email <a href="mailto:hi@andysparks.co">hi@andysparks.co</a> instead.
+                  <div><button type="button" onClick={retryVerification}>Try verification again</button></div>
+                </div>
+              )}
               <button
                 type="submit"
                 disabled={status === "sending" || !turnstileToken}
@@ -166,8 +196,9 @@ export default function ContactPage() {
               </button>
 
               {status === "error" && (
-                <p className="contact-error">
-                  Something went wrong. Please try again or email me directly.
+                <p className="contact-error" role="alert">
+                  I couldn’t confirm your message went through. Try again or email{" "}
+                  <a href="mailto:hi@andysparks.co">hi@andysparks.co</a>.
                 </p>
               )}
             </form>

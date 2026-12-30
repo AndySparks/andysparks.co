@@ -2,6 +2,8 @@
 title: "Coaches Should Accelerate Your Growth"
 date: "2019-03-24"
 description: "How coaches help founders develop a growth mindset and accelerate personal development through deliberate practice and feedback."
+image: "/images/essays/ink/practice.webp"
+imageAlt: "A tennis coach demonstrates a racket grip beside a basket of balls."
 oldPath: "/post/coaches-should-accelerate-your-growth"
 tags: ["coaching"]
 ---

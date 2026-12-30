@@ -2,8 +2,8 @@
 title: "Captain's Log: October 2021"
 date: "2021-10-27"
 description: "You might be confused. Doesn't this email usually come from MailChimp? Yes, yes, it does. But I was sick of paying $50 / mo. for something I can"
-image: "/images/essays/captains-log-oct-2021.JPG"
-imageAlt: "Captain's Log October 2021"
+image: "/images/essays/ink/mailbox.webp"
+imageAlt: "Letters spill from a roadside mailbox in autumn."
 oldPath: "/post/9-captains-log-october-2021"
 tags: ["career"]
 ---
@@ -13,6 +13,8 @@ tags: ["career"]
 You might be confused. Doesn't this email usually come from MailChimp? Yes, yes, it does. But I was sick of paying $50 / mo. for something I can get for free [here](https://andysparks.substack.com/p/fundraising-ceo-role-evolution). So, from now on, I'll be sending *Letters* out via Substack.
 
 Mom & Dad came to Denver to visit Kate and me a few weeks ago. Since I moved out of their house, I've lived in apartments, so it was such a treat to have them over to *our house* for the first time. Dad and I bonded over building a picnic table and grilling steaks.
+
+![Captain's Log October 2021](/images/essays/captains-log-oct-2021.JPG)
 
 ## Short Updates
 

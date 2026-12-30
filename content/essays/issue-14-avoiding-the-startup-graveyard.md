@@ -2,13 +2,11 @@
 title: "Avoiding the Startup Graveyard"
 date: "2023-02-05"
 description: "Two problematic ingredients, low pricing combined with high-touch sales processes, create conditions that can seduce and ultimately destroy founders and their companies."
-image: "/images/essays/startup-graveyard-small.png"
-imageAlt: "The startup graveyard"
+image: "/images/essays/ink/shipyard.webp"
+imageAlt: "A heron stands among the ribs of abandoned ships at low tide."
 oldPath: "/hoo-boy/issue-14-avoiding-the-startup-graveyard"
 tags: ["startup-strategy"]
 ---
-
-# Avoiding the Startup Graveyard
 
 The fundamental difference between small and large companies: small companies focus on creating customer value (which accidentally creates shareholder value), while large companies focus on shareholder value (which accidentally destroys customer value).
 

@@ -1,53 +1,115 @@
 ---
-title: "About Me"
+title: "About Andy"
 ---
 
-## Hey, I'm Andy
+I’ve never been particularly good at giving short answers to that question.
 
-I've spent my whole career starting things, screwing things up, and figuring out how to do them better. These days I coach startup founders and CEOs, and I'm building [Management Craft](https://managementcraft.co/) to write down everything I've learned along the way.
+I live in Columbus, Ohio, with my wife, Kate. I [coach startup founders](/coaching), [teach entrepreneurship at Ohio State](/teaching), and am working on my first novel.
 
-If you're here to learn about coaching, [that's over here](/coaching).
+I co-founded [Mattermark](https://www.hbs.edu/faculty/publications/50356) and [Holloway](https://www.holloway.com/) and wrote [*The Holloway Guide to Raising Venture Capital*](https://www.holloway.com/g/venture-capital/about).
 
-## How I got here
+That leaves out a few things.
 
-I've been an entrepreneur for about a decade across three companies. Between them, I raised over $20 million in venture capital, which sounds impressive until you learn that raising money is the easy part. What you do with it is what counts. I've spent my whole career outside traditional career paths, preferring to start things with people I respect and admire rather than work for someone else.
+For instance, the school I didn’t start, the real estate development company I didn’t start, or the several hundred books I recently fed through a scanner so I could ask my library questions.
 
-My first company, LaunchGram, failed fast. I started it with two friends in Ohio after a startup weekend. We got a $50,000 grant from an accelerator, I sold everything that didn't fit in my Ford Focus, and we drove to California for 500 Startups. By the end of the program we realized we'd started the company for the wrong reasons, so we shut it down. I think of it as my starter startup, like a starter home. Before LaunchGram, I'd never really failed at anything. I'd coasted through most things and had a good time. Starting a company and watching it not work was the first time I made real contact with reality, and honestly, it was the best thing that could've happened to me. It made me get serious. It made me grow up.
+Here’s the long answer. Feel free to skip around.
 
-After LaunchGram failed, I decided I wanted to find someone who'd already been successful and apprentice myself to them. That's what I did at Mattermark with my co-founder Danielle Morrill, who'd been the first employee at Twilio. Mattermark was a blast. We helped investors figure out which startups had momentum before anyone else could see it. Think Moneyball for startups. I sold half of the first million in revenue, and we built a daily newsletter with over 100,000 subscribers. Harvard Business School teaches [a case study about Mattermark](https://www.hbs.edu/faculty/Pages/item.aspx?num=50356). It was the most fun and the most stressful thing I'd ever done, and it taught me almost everything I know about building teams.
+<h2 id="how-i-got-here">Entrepreneurship</h2>
 
-After Mattermark, I co-founded Holloway. We started with a question I'm still obsessed with: how do you help voracious self-learners teach themselves better? We built interactive digital books and I wrote [The Holloway Guide to Raising Venture Capital](https://www.holloway.com/g/venture-capital/about). The company didn't become what we hoped, but I learned a lot about writing there. Three companies in ten years. Each one taught me something different about building, leading, and knowing when to let go.
+When I graduated in 2011, I was sure I wanted to be a rich, powerful, and successful entrepreneur.
 
-## Why coaching
+A bit grandiose, right? But shouldn’t 22-year-olds be?
 
-After ten years and three companies, a friend told me I'd be a good coach. The idea stuck because I knew what it felt like to not have one. When I was running companies, I desperately needed someone I could sit down with every couple of weeks and be really honest about what wasn't working. Not just the technical stuff, like how to hire or how to sell, but the inner stuff: the ego, the anxiety, the anger, all the stuff that was making me a worse leader than I could've been. I'm convinced I would've made a lot better decisions if I'd had that earlier.
+Looking back, I think the most important thing was that I didn’t want to get a job working for somebody else.
 
-So now I do that for other people. I work with 15 to 20 startup CEOs at any given time, sometimes CTOs, sometimes the whole founding team. Half of what I do is teaching: the best practices of hiring, performance management, sales, team building. I'm a former operator, so I've been through a lot of this before: the hiring, the feedback conversations, the sales models, the compensation plans. When I was a founder in my twenties, I didn't know any of that stuff, and I wish someone had just shown me a pretty safe way to do it so I could practice. The other half is more like being an unlicensed therapist. You can know all the right things about hiring, but if your ego won't let you hire people smarter than you, that's going to keep being a problem until you figure out what's underneath it. I bring a lot of support, but I also bring a lot of challenge. If you're saying the same thing every two weeks and not doing anything about it, I'm going to call that out. A lot of coaches are all warmth. I'm here to help people become effective leaders, not just sit here and dissect emotions. That's great work, and a therapist can help you with it. Whatever you bring to a session, I'm working to make sure you leave it more effective than you came in.
+So, two friends and I started LaunchGram. I sold everything that didn’t fit in my Ford Focus and drove to California.
 
-I coach because I'm trying to be the person I needed and didn't have, so that someone else's version doesn't have to be as hard as mine was.
+We got into 500 Startups. A few months later, I realized I didn’t particularly care about the problem we were trying to solve. Would have been nice to figure _that one_ out sooner.
 
-## Management Craft
+We shut it down.
 
-The teaching half of coaching led me to a question: what if I could write down everything I teach and make it available to people I'll never meet? [Management Craft](https://managementcraft.co/) is my answer. It's a library of mental models and frameworks for management: the formal skills, the processes, and the mindset and inner game of being a founder and leader.
+In January 2013, I had less than $20 to my name. I spent $7 of it on a Caltrain ticket to San Francisco for dinner with a bunch of other entrepreneurs.
 
-But if I'm being honest, Management Craft also exists because I missed making things. As a coach, I love the work, but I missed the part of entrepreneurship where you're designing, building, shipping. Writing and design are the two things I've always loved most, and Management Craft is where I get to do both. It's my creative outlet and my way of taking everything I've learned and putting it somewhere it can reach more people than I can coach one-on-one.
+I ordered a beer and manufactured some self-confidence.
 
-## Over beers
+My friend Danielle Morrill noticed I hadn’t ordered anything to eat. That evening, she and her husband Kevin made me one of the most memorable meals of my life. Grilled cheese, tomato soup, and a couple of cold beers.
 
-If you sat down with me for a couple hours, we'd probably talk more about philosophy and ideas than about startups.
+I was trying to figure out how to ask my parents if I could move back home. Danielle asked me what I was going to start next.
 
-I love startups, but not for the reasons you might assume. I think they're one of the most amazing creative endeavors a person can take on. Not the spreadsheets and the revenue and the fundraising, though those matter. Startups are also one of the best places for curious, self-motivated people to come in and do real work. If you want to learn, there's no better container for it. What I love is that so many people starting companies are optimistic, kind of naive, but in a really endearing way. They're incredibly earnest. I want those people out there making companies and products for the world, because I think the world is better when they do. And I want to make sure the process doesn't kick their ass so completely that they end up cynical and angry and cruel.
+As it turned out, we started Mattermark together.
 
-Part of what keeps people from going cynical is who they build with. The people you hire, the people you start with, the people you survive the hard years alongside can become your best friends for the rest of your life. There's something about making stuff with people that's hard to explain to anyone who hasn't done it. In college at Ohio State, I helped start a group called the Business Builders Club. We joked it was a drinking club with a business problem. We still text every day.
+<h2 id="coaching">Coaching</h2>
 
-My wife Kate is the Founder and CEO of [Keystone Bio](https://www.keystonebio.co), so this stuff runs through our whole life, not just mine. But sit down with me in person and I'd rather talk about what makes a good life, what we owe each other, and why making stuff with people is basically the whole point of being alive.
+Having gone to considerable lengths to avoid having a boss, I found myself in the unfortunate position of having to be one.
 
-I'm a humanist. I read a lot of science fiction. I play too many video games. [Get in touch](/contact).
+I’d had exactly one boss, and he had a habit of throwing his mouse when he got angry.
 
-## Interviews & Media
+I went looking for management training. One of our investors suggested I get a coach.
 
-You can find past interviews and media appearances [here](/media). If you'd like me on your podcast or at your event, [reach out](/contact).
+Among other things, she taught me quite a bit about organizational psychology. How gossip works its way through a company, what to do about it, and how much trouble you can get yourself into with a seemingly innocuous choice of words.
 
-### Media bio
+Most of my friends at the time were either starting companies or working at startups. We’d get together after work and discover we were all having remarkably similar problems. I’d share whatever I’d learned that week.
 
-Andy Sparks is an executive coach who works with 15 to 20 startup CEOs at any given time. He spent a decade as a founder, co-founding Mattermark (a B2B analytics company that grew to $5M ARR and over 100,000 newsletter subscribers) and Holloway (a digital book publishing company). He raised over $20 million in venture capital, wrote [The Holloway Guide to Raising Venture Capital](https://www.holloway.com/g/venture-capital/about), and is building [Management Craft](https://managementcraft.co/), a library of mental models and frameworks for management.
+Eventually, one of my friends suggested I ought to do this for a living.
+
+One of my few regrets about working with a coach is that I didn’t see her more often. At the time, meeting every other week struck me as an extravagant expense.
+
+I don’t think I fully appreciated how valuable it was to have someone in my corner. My corner. Not my company’s, my board’s, or my co-founders’.
+
+That’s a large part of what I try to be for the founders I [coach today](/coaching).
+
+<h2 id="teaching">Teaching</h2>
+
+A surprising amount of my time as a coach is spent teaching.
+
+When I moved back to Columbus, I started wondering what someone could have taught me when I was twenty that would have made a meaningful difference in my life, both as an entrepreneur and as a person.
+
+This spring, I’m teaching [Startup Lab: Validate](/teaching) at Ohio State to find out.
+
+Of course, some of the most wonderful things that happen to you in a classroom are awfully difficult to put on a syllabus.
+
+I met Nils, one of my closest friends, in Artie Isaac’s class on creativity at Ohio State. Years later, he officiated at my wedding. Now that I’m back in Columbus, we get a beer pretty much every week.
+
+I’d be awfully pleased if a few of my students were still getting beers together fifteen years from now.
+
+<h2 id="writing">Writing</h2>
+
+As a teenager, I don’t know that I thought of myself as a writer so much as a haver of opinions. My family encouraged us to have strong opinions, particularly when they agreed with theirs.
+
+For years, I found perfectly respectable excuses to write. At Mattermark, we had a daily newsletter to get out. At Holloway, I wrote another newsletter and had a book to finish.
+
+In 2019, while I was working on [_The Holloway Guide to Raising Venture Capital_](https://www.holloway.com/g/venture-capital/about), I was walking up Fifth Avenue with our senior editor, Rachel Jepsen, when she turned to me and said, “You’re such a writer.”
+
+I’ve since learned that Rachel makes a point of telling people they’re writers when she suspects they haven’t quite convinced themselves yet.
+
+It worked.
+
+A few years into coaching, I realized I missed making things. I also found myself teaching some of the same things often enough that I wanted to make them available to people I’d never meet. So I started [Management Craft](https://www.managementcraft.co/).
+
+Here, I write [essays](/essays) about things like [the peculiar advantages of buying more books than you can read](/essays/the-compound-interest-of-books) and [how many of my closest friends I’ve met at work](/essays/keepers).
+
+I’m also working on my first novel.
+
+<h2 id="library">Library</h2>
+
+Holloway, my last company, started in 2016 with one question: _What if you could ask a book a question?_
+
+My co-founder had worked at [SRI](https://en.wikipedia.org/wiki/SRI_International) on some of the technology that led to Siri. We talked endlessly about what we called "question driven search," but instead of building ChatGPT, we decided to start a book publishing company.
+
+In retrospect, I wish we’d had a little more faith in artificial intelligence.
+
+Almost a decade later, in 2026, I bought a scanner, scanned more than 500 of my books, and converted them to [Markdown](https://blog.box.com/markdown-language-makes-your-files-understandable-ai) so I could ask my entire library questions, largely fulfilling my vision for Holloway for me at least.
+
+I use the library to prepare for coaching sessions and, sometimes, to figure out what to do when I get stuck. I have a habit of getting disproportionately interested in things I don’t understand. At one point, I spent the better part of a year reading about psychotherapy because I couldn’t satisfactorily explain to myself how it differed from coaching.
+
+<h2 id="side-quests">Side Quests</h2>
+
+I have a habit of getting carried away with questions that begin with *Wouldn’t it be wonderful if…*
+
+For a while, I was convinced I wanted to start a school. I figured I ought to have a reasonably good idea what an education was for before I went to the trouble of opening one. I got as far back as the ancient Greeks.
+
+I spent another year looking into starting a real estate development company called Pattern Homes. I wanted to renovate houses to a standard of craftsmanship I rarely see in new construction.
+
+I used to be reluctant to tell people about these things. If I told you I was thinking about starting a school, the next time I saw you, you’d quite reasonably ask how the school was coming along.
+
+For a long time, I felt a little embarrassed about how many of these side quests failed to turn into a main quest (or at least a successful business). But as I’ve gotten older, I’m settling into the idea that I might be doing some of them for fun and that learning is a more than adequate end in itself.

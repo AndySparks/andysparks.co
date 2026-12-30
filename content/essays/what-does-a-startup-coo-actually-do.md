@@ -2,6 +2,8 @@
 title: "What Does a Startup COO Actually Do?"
 date: "2015-07-15"
 description: "I believe the job of a founding COO is to do the most important things the company hasn't hired for yet, hire or delegate to someone in your place, and move on."
+image: "/images/essays/ink/wings.webp"
+imageAlt: "A stage manager watches a performance from the wings."
 oldPath: "/post/what-does-a-startup-coo-actually-do"
 tags: ["startup-strategy","management"]
 ---

@@ -2,6 +2,8 @@
 title: "Why You Should Take Notes on Everything"
 date: "2019-04-13"
 description: "In Where Good Ideas Come From, Steven Johnson writes about what he calls 'the slow hunch.' Charles Darwin didn't wake up one day with the entire theory of natural"
+image: "/images/essays/ink/notebook.webp"
+imageAlt: "A pen rests on a pocket notebook filled with sketches of birds."
 oldPath: "/post/why-you-should-take-notes-on-everything"
 tags: ["founder-leadership"]
 ---

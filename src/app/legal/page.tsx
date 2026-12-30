@@ -1,3 +1,4 @@
+import { sharing } from "@/lib/sharing";
 import { Container } from "@/components/Container";
 import { getPageContent } from "@/lib/pages";
 import { MDXRemote } from "next-mdx-remote/rsc";
@@ -7,9 +8,7 @@ export const metadata = {
   title: "Legal",
   description:
     "Terms of use, privacy policy, and copyright information for andysparks.co.",
-  alternates: {
-    canonical: "/legal",
-  },
+  ...sharing("/legal", "home"),
 };
 
 export default function LegalPage() {

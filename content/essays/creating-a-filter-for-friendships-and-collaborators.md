@@ -2,6 +2,8 @@
 title: "Creating a Filter for Friendships and Collaborators"
 date: "2019-03-30"
 description: "A few weeks back, a friend of mine asked me a question over text. 'Now that you are where you are in your career, fairly established, how do you"
+image: "/images/essays/ink/coast.webp"
+imageAlt: "Two friends walk a trail above the Pacific."
 oldPath: "/post/creating-a-filter-for-friendships-and-collaborators"
 tags: ["career"]
 ---

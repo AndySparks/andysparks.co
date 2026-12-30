@@ -2,6 +2,8 @@
 title: "Ten Year Careers"
 date: "2019-02-16"
 description: "My favorite people are irrationally passionate. They're the ones who get to work getting things done and forego the temptation to stick to talk."
+image: "/images/essays/ink/oxen.webp"
+imageAlt: "Two yoked oxen pull a cart through a field."
 oldPath: "/post/ten-year-careers"
 tags: ["coaching","career"]
 ---

@@ -2,13 +2,11 @@
 title: "The Should Factory"
 date: "2023-01-08"
 description: "Your inner jerk telling you what you should have done. Should is a word we use to shame ourselves and others. Don't should yourself."
-image: "/images/essays/hoo-boy-12.png"
-imageAlt: "Hoo Boy Issue 12"
+image: "/images/essays/ink/paper-mill.webp"
+imageAlt: "A machine turns out paper as discarded drafts pile up."
 oldPath: "/hoo-boy/issue-12-the-should-factory"
 tags: ["founder-leadership"]
 ---
-
-# The Should Factory
 
 Your inner jerk telling you what you "should" have done.
 

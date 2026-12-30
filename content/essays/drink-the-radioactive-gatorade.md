@@ -2,8 +2,8 @@
 title: "Drink the Radioactive Gatorade"
 date: "2026-03-07"
 description: "My best description of the current moment is that a small subset of the population just realized they can drink radioactive Gatorade and get superpowers."
-image: "/images/essays/drink-radioactive-gatorade.png"
-imageAlt: "Drink the Radioactive Gatorade"
+image: "/images/essays/ink/forest-glass.webp"
+imageAlt: "A tumbler glows on a stone plinth beneath towering redwoods."
 oldPath: "/p/drink-the-radioactive-gatorade"
 tags: ["founder-leadership"]
 ---

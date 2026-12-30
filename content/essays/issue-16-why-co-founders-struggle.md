@@ -2,13 +2,11 @@
 title: "Why We're Unprepared for Co-Founder Relationships"
 date: "2023-03-12"
 description: "What makes business partnerships so much more likely to overwhelm us when compared to life partnerships? Start conditions differ, blame is easier than responsibility."
-image: "/images/essays/fight-small.png"
-imageAlt: "Co-founders struggling"
+image: "/images/essays/ink/rowboat.webp"
+imageAlt: "Two rowers pull in opposite directions on a choppy lake."
 oldPath: "/hoo-boy/issue-16-why-co-founders-struggle"
 tags: ["management"]
 ---
-
-# Why We're Unprepared for Co-Founder Relationships
 
 When I first sat down to write this piece, I wrote it in the voice of McSweeny's. Humor speaks delightful truths, and while I laughed at my writing, I couldn't help but feel like it would leave readers with shame. It was funny, but it was, frankly, kind of mean. I rewrote it.
 

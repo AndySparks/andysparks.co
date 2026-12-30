@@ -2,6 +2,8 @@
 title: "Complaints Are Gifts"
 date: "2019-09-21"
 description: "In the first few years I was managing people it felt like everyone had something to complain about. The grievances poured into a sad swimming pool"
+image: "/images/essays/ink/parcel.webp"
+imageAlt: "A sprig of rosemary is tucked under the twine of a small parcel."
 oldPath: "/post/complaints-are-gifts"
 tags: ["management"]
 ---

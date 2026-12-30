@@ -9,22 +9,21 @@
 
 .essay-title {
   font-size: var(--type-h1);
-  font-weight: 700;
+  font-weight: 500;
   line-height: var(--leading-tight);
-  color: var(--color-evergreen);
+  color: var(--color-heading);
   margin-bottom: var(--space-xs);
 }
 
 .essay-date {
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   color: var(--color-ink-light);
 }
 
 .essay-hero-image {
   margin-top: var(--space-md);
-  border-radius: 4px;
-  overflow: hidden;
+  mix-blend-mode: multiply;
 }
 
 .essay-hero-image img {
@@ -32,6 +31,7 @@
 }
 
 .essay-content {
+  overflow-wrap: anywhere;
   font-size: var(--type-body);
   line-height: var(--leading-body);
   color: var(--color-ink);
@@ -84,7 +84,7 @@
   position: absolute;
   left: 0.25em;
   top: 0;
-  color: var(--color-olive);
+  color: var(--color-secondary);
   font-size: 0.9em;
   line-height: var(--leading-body);
 }
@@ -103,7 +103,7 @@
   position: absolute;
   left: 0;
   top: 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   color: var(--color-ink-light);
   line-height: var(--leading-body);
@@ -112,7 +112,7 @@
 
 /* --- Blockquotes: Bringhurst-style pull quotes --- */
 .essay-content blockquote {
-  border-left: 2px solid var(--color-brass);
+  border-left: 2px solid var(--color-accent);
   padding-left: var(--space-md);
   margin-left: 0;
   margin-top: var(--space-md);
@@ -128,7 +128,7 @@
 /* Attribution inside blockquote: last <p> without quotes is typically
    "Title p. xxx" or "— Author, Title" */
 .essay-content blockquote p:last-child:not(:only-child) {
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   font-style: normal;
   color: var(--color-ink-light);
@@ -137,7 +137,7 @@
 
 .essay-content strong {
   font-weight: 600;
-  color: var(--color-evergreen);
+  color: var(--color-heading);
 }
 
 .essay-content em {
@@ -153,7 +153,7 @@
 .essay-back {
   display: inline-block;
   margin-bottom: var(--space-sm);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-xs);
   color: var(--color-ink-light);
   text-decoration: none;
@@ -163,8 +163,16 @@
 
 @media (hover: hover) and (pointer: fine) {
   .essay-back:hover {
-    color: var(--color-forest);
+    color: var(--color-action);
   }
+}
+
+.essay-continuation {
+  margin-top: var(--space-md);
+  font-size: var(--type-sm);
+  line-height: var(--leading-body);
+  color: var(--color-ink-light);
+  text-wrap: pretty;
 }
 
 .essay-related {
@@ -176,7 +184,7 @@
 .essay-related h2 {
   font-size: var(--type-h3);
   font-weight: 600;
-  color: var(--color-evergreen);
+  color: var(--color-heading);
   margin-bottom: var(--space-sm);
 }
 
@@ -187,19 +195,6 @@
 
 .essay-related li {
   margin-bottom: var(--space-xs);
-}
-
-.essay-related a {
-  font-size: var(--type-body);
-  color: var(--color-primary);
-  text-decoration: none;
-  transition: color var(--duration-fast) var(--ease-default);
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .essay-related a:hover {
-    color: var(--color-forest);
-  }
 }
 
 @media (max-width: 640px) {

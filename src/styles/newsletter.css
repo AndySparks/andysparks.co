@@ -11,10 +11,11 @@
 
 .newsletter-input {
   flex: 1;
+  min-width: 0;
   padding: var(--space-xs) 12px;
-  font-family: var(--font-mono);
-  font-size: var(--type-sm);
-  background: var(--color-warm-paper);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  background: var(--color-wash);
   border: 1px solid var(--color-divider);
   border-radius: 4px;
   color: var(--color-ink);
@@ -22,7 +23,7 @@
 }
 
 .newsletter-input::placeholder {
-  color: var(--color-muted);
+  color: var(--color-secondary);
 }
 
 .newsletter-input:focus {
@@ -32,11 +33,11 @@
 
 .newsletter-button {
   padding: var(--space-xs) var(--space-sm);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-sm);
   font-weight: 600;
-  background: var(--color-forest);
-  color: var(--color-parchment);
+  background: var(--color-action);
+  color: var(--color-paper);
   border: none;
   border-radius: 4px;
   cursor: pointer;
@@ -50,7 +51,7 @@
 
 @media (hover: hover) and (pointer: fine) {
   .newsletter-button:hover {
-    background: var(--color-evergreen);
+    background: var(--color-heading);
   }
 }
 
@@ -61,13 +62,18 @@
 
 .newsletter-success {
   margin-top: var(--space-md);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
   font-size: var(--type-sm);
-  color: var(--color-forest);
+  color: var(--color-action);
 }
 
 .newsletter-error {
   font-size: var(--type-sm);
-  color: var(--color-ember);
+  color: var(--color-error);
   margin-top: var(--space-xs);
+}
+
+.newsletter-body .newsletter-sample {
+  margin-top: var(--space-lg);
+  font-size: 16px;
 }

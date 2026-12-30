@@ -2,13 +2,11 @@
 title: "Running Great One-on-Ones"
 date: "2023-03-26"
 description: "1:1 meetings, when done well, are to a great working relationship as diet and exercise are to long-term health. A comprehensive guide to effective one-on-ones."
-image: "/images/essays/one-on-one-small.png"
-imageAlt: "One-on-one meetings"
+image: "/images/essays/ink/two-chairs.webp"
+imageAlt: "Two chairs and two cups of coffee at a quiet window table."
 oldPath: "/hoo-boy/issue-17-teach-your-teamt-run-great-one-on-one-meetings"
 tags: ["management"]
 ---
-
-# Running Great One-on-Ones
 
 Many coaching conversations begin with clients identifying perceived performance issues with employees. However, the real problem frequently stems from absent or ineffective one-on-one meetings. "1:1 meetings, when done well, are to a great working relationship as diet and exercise are to long-term health."
 

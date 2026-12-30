@@ -2,6 +2,8 @@
 title: "Failure, Depression, and Yoda"
 date: "2016-09-20"
 description: "Isaac Asimov wrote a book called The End of Eternity. It's a great science fiction novel about a world where time travel is constantly used to change history."
+image: "/images/essays/ink/watch.webp"
+imageAlt: "A pocket watch lies open on a workbench beside tiny gears and springs."
 oldPath: "/post/failure-depression-and-yoda"
 tags: ["coaching"]
 ---

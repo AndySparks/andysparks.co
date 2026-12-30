@@ -12,6 +12,7 @@ export type EssayFrontmatter = {
   image?: string;
   imageAlt?: string;
   tags?: string[];
+  continuation?: { when: string; label: string; slug: string };
 };
 
 export type PageFrontmatter = {

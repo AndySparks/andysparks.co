@@ -2,8 +2,8 @@
 title: "The Compound Interest of Books"
 date: "2025-02-06"
 description: "There's an unexpected upside to my bad habit of buying too many books: when they all sit unread together, they create a kind of natural selection."
-image: "/images/essays/21-essays-by-andy.png"
-imageAlt: "21 essays by Andy"
+image: "/images/essays/ink/reading-room.webp"
+imageAlt: "Sunlight falls on an open volume surrounded by towering stacks of books."
 oldPath: "/p/the-compound-interest-of-books"
 tags: ["career"]
 ---

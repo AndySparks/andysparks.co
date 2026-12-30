@@ -28,7 +28,7 @@ All content on this site, including essays, page copy, and images, is copyright 
 
 ## Typography
 
-Body text and headings are set in Fraunces, designed by Phaedra Charles and Flavia Zimbardi. Code and labels use IBM Plex Mono by Mike Abbink and Bold Monday.
+Text is set in Inter.
 
 ## Contact
 

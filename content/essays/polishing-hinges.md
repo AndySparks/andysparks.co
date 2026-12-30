@@ -2,6 +2,8 @@
 title: "Polishing Hinges"
 date: "2019-10-06"
 description: "In my century-old house, the hinges on every door are covered in layers of paint. For a hundred years, the people painting this house refused to find a screwdriver"
+image: "/images/essays/ink/hinge.webp"
+imageAlt: "Peeling paint reveals the floral pattern of an old door hinge."
 oldPath: "/post/polishing-hinges"
 tags: ["management"]
 ---

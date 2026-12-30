@@ -2,13 +2,11 @@
 title: "1800's Wisdom: Three Components of a Business"
 date: "2022-12-04"
 description: "Andrew Ure argued factories needed three harmonious systems: the moral system, the mechanical system, and the commercial system. This still holds today."
-image: "/images/essays/hoo-boy-10.png"
-imageAlt: "Hoo Boy Issue 10"
+image: "/images/essays/ink/looms.webp"
+imageAlt: "Overhead belts drive the looms in a textile mill."
 oldPath: "/hoo-boy/issue-10-breaking-businesses-down-into-three-systems"
 tags: ["startup-strategy"]
 ---
-
-# 1800's Wisdom: Three Components of a Business
 
 American business has become a story of small heroes and scaled-up villains.
 

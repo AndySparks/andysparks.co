@@ -1,42 +1,26 @@
+import { profile } from "@/lib/profile";
 import type { Metadata } from "next";
-import { Fraunces, IBM_Plex_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CookieConsent } from "@/components/CookieConsent";
 import "./globals.css";
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
+  style: ["normal", "italic"],
   axes: ["opsz"],
-});
-
-const ibmPlexMono = IBM_Plex_Mono({
-  variable: "--font-ibm-plex-mono",
-  subsets: ["latin"],
-  weight: ["400", "600"],
 });
 
 export const metadata: Metadata = {
   title: {
-    default: "Andy Sparks — Executive Coach for Startup Founders & CEOs",
+    default: profile.title,
     template: "%s / Andy Sparks",
   },
-  description:
-    "Andy Sparks is an executive coach for startup founders and CEOs. Previously co-founded Mattermark and Holloway. Writing about leadership, craft, and human flourishing.",
+  description: profile.description,
   metadataBase: new URL("https://andysparks.co"),
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    siteName: "Andy Sparks",
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@andysparks",
-  },
+  robots: process.env.VERCEL_ENV === "preview" ? { index: false, follow: false } : undefined,
 };
 
 export default function RootLayout({
@@ -45,12 +29,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${ibmPlexMono.variable}`}>
+    <html lang="en" className={inter.variable}>
+      <head>
+        <noscript>
+          <style>{`form:is(.newsletter-form, .site-footer-signup-form, .contact-form) { display: none; }`}</style>
+        </noscript>
+      </head>
       <body>
         <Header />
         <main>{children}</main>
         <Footer />
-        <CookieConsent />
+        {process.env.VERCEL_ENV === "production" && <CookieConsent />}
       </body>
     </html>
   );

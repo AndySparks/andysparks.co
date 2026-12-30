@@ -2,6 +2,8 @@
 title: "Knocking on Doors"
 date: "2019-12-15"
 description: "Over the last year, I've spent a lot of time thinking about how we get the word out about Holloway. I've read more than I ever thought I would about marketing."
+image: "/images/essays/ink/doorstep.webp"
+imageAlt: "A visitor with books under his arm raises his hand to knock."
 oldPath: "/post/knocking-on-doors"
 tags: ["startup-strategy"]
 ---

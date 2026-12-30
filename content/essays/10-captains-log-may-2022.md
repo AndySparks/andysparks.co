@@ -2,9 +2,13 @@
 title: "Captain's Log: May, 2022"
 date: "2022-05-31"
 description: "My last letter was in October of 2021. Since then, I've written and re-written this letter at least three times. Maybe I should just send the damn"
-image: "/images/essays/captains-log-may-2022.png"
-imageAlt: "Captain's Log May 2022"
+image: "/images/essays/ink/drafts.webp"
+imageAlt: "Crumpled drafts surround a typewriter by a window."
 oldPath: "/post/10-captains-log-may-2022"
+continuation:
+  when: "October 2022"
+  label: "The project I waited two months to start"
+  slug: "11-the-story-behind-my-latest-project-hoo-boy"
 tags: ["career"]
 ---
 
@@ -25,6 +29,8 @@ And after two weeks, I'm the most unblocked I've been in two years. Everything f
 **We Live in San Francisco Now (again)**: It was only in May of 2021 that Kate and I moved to Denver. But in December of 2021, Andreessen Horowitz offered Kate a job on their biotech team. She loved the team, loved the shape of the job. And to be honest, we never fell in love with Denver. So, we moved back to San Francisco in January. And I have to eat crow here. After 8 years in San Francisco, I left with a bad taste in my mouth and I took the city for granted. Coming back, I see everything in a new light. The year-round flowers, the never-too-hot and never-too-cold is pretty damned nice. And the food. Every city has its issues, but San Francisco is a beautiful place full of wonderful people.
 
 ## Projects
+
+![Captain's Log May 2022](/images/essays/captains-log-may-2022.png)
 
 **Letters to Captain's Log**: You may have noticed the newsletter changed names (again). I'm sorry for all the back-and-forth, and I can imagine it feels uncomfortable with all the jostling. I imagine my readers saying, "Lawd, this guy sure is flaky about his naming." But once I get past the self-criticism, I can see that I didn't have a great name and "Letters" was always a placeholder until I came up with something that fit. Captain's Log feels right for public updates on my life, projects, and more.
 

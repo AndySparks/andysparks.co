@@ -1,22 +1,33 @@
+import { sharing } from "@/lib/sharing";
 import { Container } from "@/components/Container";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { getAllEssays } from "@/lib/essays";
 import Link from "next/link";
-import Image from "next/image";
 import "../../styles/essays.css";
 
 export const metadata = {
-  title: "Essays on Startups, Coaching & Leadership",
+  title: "Essays on Friendship, Work & Starting Companies",
   description:
-    "Essays on startup leadership, executive coaching, management, and human flourishing by Andy Sparks. Practical insights from coaching founders and building companies.",
-  alternates: {
-    canonical: "/essays",
-  },
+    "Andy Sparks on finding friends, building companies, and figuring out what makes work worth doing.",
+  ...sharing("/essays", "essays"),
 };
 
+// Only A1 pieces selected by Andy. Keep external work out of local essay routes.
+const managementCraft = [
+  { title: "Defining Roles", slug: "defining-roles", date: "2026-07-14" },
+  { title: "Turning Whispers into Standards", slug: "turning-whispers-into-standards", date: "2026-07-08" },
+  { title: "Knowing What Great Looks Like", slug: "knowing-what-great-looks-like", date: "2026-06-17" },
+].map(({ title, slug, date }) => ({
+  title, date, href: `https://www.managementcraft.co/competencies/${slug}`,
+  publication: "Management Craft",
+}));
+
 export default function EssaysPage() {
-  const essays = getAllEssays();
-  const [featured, ...rest] = essays;
+  const local = getAllEssays().map(({ title, slug, date }) => ({
+    title, date, href: `/essays/${slug}`, publication: null,
+  }));
+  const essays = [...local, ...managementCraft].sort((a, b) => b.date.localeCompare(a.date));
+  const years = [...new Set(essays.map(({ date }) => date.slice(0, 4)))];
 
   return (
     <section className="essays-page">
@@ -29,78 +40,42 @@ export default function EssaysPage() {
       <Container wide>
         <h1>Essays</h1>
 
-        {/* Featured essay */}
-        {featured && (
-          <Link
-            href={`/essays/${featured.slug}`}
-            className="essay-featured"
-          >
-            {featured.image && (
-              <div className="essay-featured-image">
-                <Image
-                  src={featured.image}
-                  alt={featured.imageAlt || featured.title}
-                  fill
-                  sizes="(max-width: 940px) 100vw, 940px"
-                  priority
-                />
-              </div>
-            )}
-            <div className="essay-featured-body">
-              <div className="essay-featured-date">
-                {new Date(featured.date).toLocaleDateString("en-US", {
-                  year: "numeric",
-                  month: "long",
-                  day: "numeric",
-                })}
-              </div>
-              <h2 className="essay-featured-title">{featured.title}</h2>
-              {featured.description && (
-                <p className="essay-featured-description">
-                  {featured.description}
-                </p>
-              )}
-            </div>
-          </Link>
-        )}
+        <p className="essay-intro">
+          If you’re thinking about quitting something, try{" "}
+          <Link href="/essays/the-awkward-adolescence-of-ambition">The Awkward Adolescence of Ambition</Link>.
+          If you’ve made some of your closest friends at work,{" "}
+          <Link href="/essays/keepers">Keepers</Link>.
+          And if you need an excuse to buy another book,{" "}
+          <Link href="/essays/the-compound-interest-of-books">The Compound Interest of Books</Link>.{" "}
+          <Link href="/newsletter">Get new essays by email →</Link>
+        </p>
 
-        {/* Card grid */}
-        <ul className="essay-grid">
-          {rest.map((essay) => (
-            <li key={essay.slug} className="essay-card">
-              <Link
-                href={`/essays/${essay.slug}`}
-                className="essay-card-link"
-              >
-                {essay.image && (
-                  <div className="essay-card-image">
-                    <Image
-                      src={essay.image}
-                      alt={essay.imageAlt || essay.title}
-                      fill
-                      sizes="(max-width: 640px) 100vw, 450px"
-                    />
-                  </div>
-                )}
-                <div className="essay-card-body">
-                  <div className="essay-card-date">
-                    {new Date(essay.date).toLocaleDateString("en-US", {
-                      year: "numeric",
-                      month: "long",
-                      day: "numeric",
-                    })}
-                  </div>
-                  <h3 className="essay-card-title">{essay.title}</h3>
-                  {essay.description && (
-                    <p className="essay-card-description">
-                      {essay.description}
-                    </p>
-                  )}
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        {years.map((year) => (
+          <section className="archive-year" key={year}>
+            <h2>{year}</h2>
+            <ul>
+              {essays.filter((essay) => essay.date.startsWith(year)).map((essay) => (
+                <li key={essay.href}>
+                  <Link href={essay.href}>
+                    <span>
+                      {essay.title}
+                      {essay.publication && (
+                        <span className="archive-publication">
+                          {essay.publication} <span aria-hidden="true">↗</span>
+                        </span>
+                      )}
+                    </span>
+                    <time dateTime={essay.date}>
+                      {new Date(essay.date).toLocaleDateString("en-US", {
+                        month: "short", day: "numeric", timeZone: "UTC",
+                      })}
+                    </time>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </Container>
     </section>
   );

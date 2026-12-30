@@ -2,6 +2,8 @@
 title: "It's Your Ship to Steer"
 date: "2019-05-04"
 description: "There's this Jim Beam commercial I love. It's called Bold Choices. It's the best commercial I've ever seen."
+image: "/images/essays/ink/helm.webp"
+imageAlt: "A sailor guides a schooner toward a distant headland."
 oldPath: "/post/its-your-ship-to-steer"
 tags: ["career"]
 ---

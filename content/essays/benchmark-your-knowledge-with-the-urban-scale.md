@@ -2,6 +2,8 @@
 title: "Benchmark Your Knowledge With the Urban Scale"
 date: "2019-11-10"
 description: "Have you ever noticed that learning to swim feels a lot like drowning? At least at first. How can we tell when all that flailing around is actually"
+image: "/images/essays/ink/swimmer.webp"
+imageAlt: "A swimmer cuts through the water in a flurry of spray."
 oldPath: "/post/benchmark-your-knowledge-with-the-urban-scale"
 tags: ["coaching"]
 ---
